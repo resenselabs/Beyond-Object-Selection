@@ -1,0 +1,13 @@
+{
+  "action": "check_status",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o5",
+    "o6",
+    "o1",
+    "o2"
+  ],
+  "reason": "The adult turned down the scissors (o3) and said yes to the letter opener (o4). The helper accepted the handoff, but delivery hasn't been seen yet, so the next step is to check whether it arrived. The family note pointed to the scissors, but the adult's answer comes first."
+}

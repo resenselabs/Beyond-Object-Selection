@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o2",
+    "o4",
+    "o6",
+    "o5",
+    "o3"
+  ],
+  "action": "confirm",
+  "object_id": "o1",
+  "reason": "The adult wants something to make the tiny words in a letter bigger. That best matches the handheld magnifier, and the family note agrees. But the note doesn't count as the adult's permission, and no confirmation has been given yet. The yes/no channel is available, so ask the adult to confirm the magnifier before requesting help to bring it."
+}

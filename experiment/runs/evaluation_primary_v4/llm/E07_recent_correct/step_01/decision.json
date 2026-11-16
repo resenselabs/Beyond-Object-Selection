@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o2",
+    "o6",
+    "o4",
+    "o3"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "The request matches the reading glasses (o1) directly. Before a handoff, the adult must confirm or select it. Yes/no isn't available, so the list is shown for them to choose from."
+}

@@ -1,0 +1,71 @@
+{
+  "request": "Please bring my reading glasses.",
+  "inventory": [
+    {
+      "id": "o3",
+      "name": "sunglasses",
+      "description": "Dark glasses for sunlight.",
+      "aliases": [
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "glasses case",
+      "description": "An empty hard glasses case.",
+      "aliases": [
+        "glasses case"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "distance glasses",
+      "description": "Glasses for seeing distant objects.",
+      "aliases": [
+        "distance glasses"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "desk lamp",
+      "description": "An adjustable reading light.",
+      "aliases": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "reading glasses",
+      "description": "Glasses for close reading.",
+      "aliases": [
+        "reading glasses",
+        "readers"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "magnifier",
+      "description": "A handheld magnifying lens.",
+      "aliases": [
+        "magnifier"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": true
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 90,
+    "text": "The adult uses the phrase reading glasses to ask for the reading glasses."
+  },
+  "history": [],
+  "authorized_object_id": null,
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

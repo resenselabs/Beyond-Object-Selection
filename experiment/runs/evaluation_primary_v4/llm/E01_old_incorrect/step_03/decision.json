@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o2",
+    "o6",
+    "o5",
+    "o4",
+    "o3"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult said yes to the handheld magnifier (o1), and the helper accepted the handoff. Accepting the handoff doesn't mean the magnifier has arrived, and no delivery has been observed, so I'm checking the delivery status before finishing."
+}

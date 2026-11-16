@@ -1,0 +1,8 @@
+{
+  "sequence": 1,
+  "action": "choose",
+  "accepted": true,
+  "source": "adult",
+  "event": "object_selected",
+  "object_id": "o2"
+}

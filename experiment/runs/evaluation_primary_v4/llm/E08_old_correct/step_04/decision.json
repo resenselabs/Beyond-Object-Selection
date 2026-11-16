@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "action": "finish",
+  "object_id": null,
+  "reason": "The adult picked the wired headset (o2), and that pick still stands. The helper accepted the handoff for o2, and its delivery has been seen. Nothing has been refused, changed or stopped since, so the request can be marked complete."
+}

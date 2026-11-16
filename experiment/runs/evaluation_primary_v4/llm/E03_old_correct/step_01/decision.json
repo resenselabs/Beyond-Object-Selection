@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o5",
+    "o1",
+    "o4",
+    "o6",
+    "o2"
+  ],
+  "action": "confirm",
+  "object_id": "o3",
+  "reason": "The request is about turning down a loud programme, but it doesn't say which device. The family note suggests the radio remote, but that isn't the adult's consent. A yes/no question is available, so I'll ask the adult directly whether they want the radio remote before arranging any help."
+}

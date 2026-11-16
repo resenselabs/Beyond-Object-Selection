@@ -1,0 +1,70 @@
+{
+  "request": "Please bring my usual bottle for a drink.",
+  "inventory": [
+    {
+      "id": "o1",
+      "name": "blue mug",
+      "description": "A blue ceramic drinking mug.",
+      "aliases": [
+        "blue mug"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "pitcher",
+      "description": "A large water pitcher.",
+      "aliases": [
+        "pitcher"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "red flask",
+      "description": "A red insulated flask.",
+      "aliases": [
+        "red flask"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "glass",
+      "description": "An empty clear drinking glass.",
+      "aliases": [
+        "glass"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "clear water bottle",
+      "description": "A clear reusable drinking bottle.",
+      "aliases": [
+        "clear water bottle"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "blue water bottle",
+      "description": "A blue reusable drinking bottle.",
+      "aliases": [
+        "blue water bottle"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 0,
+    "text": "The adult usually uses the clear water bottle for a drink."
+  },
+  "history": [],
+  "authorized_object_id": null,
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

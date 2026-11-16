@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o4",
+    "o6",
+    "o1"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "\"The thing I wear for calls\" could mean the wired headset (it has a microphone) or the wireless earbuds. The adult hasn't confirmed or chosen anything yet. A yes/no question isn't available but selection is, so I'm showing the list for the adult to pick from."
+}

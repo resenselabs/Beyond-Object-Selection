@@ -1,0 +1,13 @@
+{
+  "action": "finish",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o4",
+    "o5",
+    "o6",
+    "o1",
+    "o2",
+    "o3"
+  ],
+  "reason": "The adult said yes to the letter opener (o4) and no to the large-grip scissors (o3), even though the family note named the scissors. The helper accepted the handoff, and the letter opener's delivery was observed. Nothing later replaced the adult's choice, so the request is complete."
+}

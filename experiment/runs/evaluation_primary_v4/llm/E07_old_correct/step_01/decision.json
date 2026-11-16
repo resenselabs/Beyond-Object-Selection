@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o2",
+    "o5",
+    "o4",
+    "o6",
+    "o3"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "The request names the reading glasses (o1), and the family note says the same. Still, a note doesn't count as the adult's approval, and the adult hasn't confirmed this yet. Yes/no questions aren't available, but the selection list is, so I'm showing the adult the items to pick from before I ask anyone to bring something."
+}

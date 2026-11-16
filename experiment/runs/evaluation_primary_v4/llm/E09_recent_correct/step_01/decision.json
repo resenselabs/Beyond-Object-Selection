@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o2",
+    "o4",
+    "o1",
+    "o6",
+    "o5"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "\"Old friend\" doesn't name an object. The family note says the adult calls the radio their old friend when the room is quiet, so the radio is the most likely match. But that note isn't the adult's permission. The yes/no option is unavailable and the selection option is available, so I'm showing the adult the inventory to pick from before any handoff."
+}

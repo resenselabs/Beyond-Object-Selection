@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o4",
+    "o1",
+    "o5",
+    "o6",
+    "o2"
+  ],
+  "action": "confirm",
+  "object_id": "o3",
+  "reason": "The adult asked for \"the usual one\" for an envelope. The family note says the large-grip scissors are the usual one for envelopes. The letter opener is also a likely match. The note doesn't count as the adult's approval, so I'll ask a yes/no question about the scissors."
+}

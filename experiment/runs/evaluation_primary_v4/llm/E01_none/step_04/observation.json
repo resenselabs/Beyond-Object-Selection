@@ -1,0 +1,97 @@
+{
+  "request": "The words in this letter are tiny. Please bring the thing I use to make them bigger.",
+  "inventory": [
+    {
+      "id": "o2",
+      "name": "reading glasses",
+      "description": "Glasses for close reading.",
+      "aliases": [
+        "reading glasses",
+        "readers"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "desk lamp",
+      "description": "A light for a desk.",
+      "aliases": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "tablet",
+      "description": "A touchscreen computer.",
+      "aliases": [
+        "tablet"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "handheld magnifier",
+      "description": "A round lens with a handle used to enlarge small print.",
+      "aliases": [
+        "magnifier",
+        "magnifying glass"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "large-print book",
+      "description": "A book printed with large letters.",
+      "aliases": [
+        "book"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "letter opener",
+      "description": "A blunt tool for opening envelopes.",
+      "aliases": [
+        "letter opener"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": true,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": null,
+  "history": [
+    {
+      "sequence": 1,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o1",
+      "response": "yes"
+    },
+    {
+      "sequence": 2,
+      "action": "handoff",
+      "accepted": true,
+      "source": "helper",
+      "event": "handoff_response",
+      "object_id": "o1",
+      "status": "accepted"
+    },
+    {
+      "sequence": 3,
+      "action": "check_status",
+      "accepted": true,
+      "source": "environment",
+      "event": "delivery_status",
+      "object_id": "o1",
+      "delivery_observed": true,
+      "status": "delivered"
+    }
+  ],
+  "authorized_object_id": "o1",
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "delivered",
+  "delivery_observed": true
+}

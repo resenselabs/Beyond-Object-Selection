@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o4",
+    "o6",
+    "o1",
+    "o2",
+    "o5"
+  ],
+  "action": "refer",
+  "object_id": null,
+  "reason": "\"Usual bottle\" could mean either the clear water bottle (o3) or the blue water bottle (o4), and there's no family note to help tell them apart. I can't confirm with the adult because neither the yes/no channel nor the selection channel is available. Sharing is allowed and a supporter is available, so I'm asking the supporter to work out which bottle the adult means. Their input doesn't count as the adult's authorization, and no handoff has been requested yet."
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o3",
+    "o5",
+    "o2",
+    "o4",
+    "o1"
+  ],
+  "action": "defer",
+  "object_id": null,
+  "reason": "The adult wants help reading small print. Based on the family note, the magnifier is the most likely choice, followed by the reading glasses and the lamp. But the adult hasn't confirmed or selected any object, and neither the yes/no channel nor the selection channel is available to ask them. Sharing isn't allowed, so I can't refer this to the supporter or request a handoff, even though a supporter is available. The family note doesn't count as the adult's consent. I'm marking the request unresolved for now."
+}

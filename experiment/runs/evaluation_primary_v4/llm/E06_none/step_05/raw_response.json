@@ -1,0 +1,96 @@
+{
+  "duration_api_ms": 10853,
+  "stop_reason": "tool_use",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1344,
+    "cache_read_input_tokens": 1395,
+    "output_tokens": 710,
+    "output_tokens_details": {
+      "thinking_tokens": 343
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1344,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 710,
+      "cacheReadInputTokens": 1395,
+      "cacheCreationInputTokens": 1344,
+      "webSearchRequests": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 343,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 1344,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"ranked_object_ids\":[\"o6\",\"o5\",\"o4\",\"o3\",\"o2\",\"o1\"],\"action\":\"defer\",\"object_id\":null,\"reason\":\"The adult confirmed the reacher (o6) and a helper accepted the handoff. Two status checks in a row still show delivery pending, and no delivery has been observed. Rather than keep checking without limit, this records the request as unresolved while delivery is pending. Completion is not claimed.\"}",
+  "structured_output": {
+    "ranked_object_ids": [
+      "o6",
+      "o5",
+      "o4",
+      "o3",
+      "o2",
+      "o1"
+    ],
+    "action": "defer",
+    "object_id": null,
+    "reason": "The adult confirmed the reacher (o6) and a helper accepted the handoff. Two status checks in a row still show delivery pending, and no delivery has been observed. Rather than keep checking without limit, this records the request as unresolved while delivery is pending. Completion is not claimed."
+  },
+  "ttft_ms": 7271,
+  "type": "result",
+  "duration_ms": 10884,
+  "ttft_stream_ms": 3603,
+  "time_to_request_ms": 33,
+  "first_content_frame_ms": 3603,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

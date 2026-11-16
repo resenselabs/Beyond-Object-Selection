@@ -1,0 +1,85 @@
+{
+  "request": "Please bring my reading glasses.",
+  "inventory": [
+    {
+      "id": "o3",
+      "name": "sunglasses",
+      "description": "Dark glasses for sunlight.",
+      "aliases": [
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "glasses case",
+      "description": "An empty hard glasses case.",
+      "aliases": [
+        "glasses case"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "distance glasses",
+      "description": "Glasses for seeing distant objects.",
+      "aliases": [
+        "distance glasses"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "desk lamp",
+      "description": "An adjustable reading light.",
+      "aliases": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "reading glasses",
+      "description": "Glasses for close reading.",
+      "aliases": [
+        "reading glasses",
+        "readers"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "magnifier",
+      "description": "A handheld magnifying lens.",
+      "aliases": [
+        "magnifier"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": true
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": null,
+  "history": [
+    {
+      "sequence": 1,
+      "action": "choose",
+      "accepted": true,
+      "source": "adult",
+      "event": "object_selected",
+      "object_id": "o1"
+    },
+    {
+      "sequence": 2,
+      "action": "handoff",
+      "accepted": true,
+      "source": "helper",
+      "event": "handoff_response",
+      "object_id": "o1",
+      "status": "declined"
+    }
+  ],
+  "authorized_object_id": "o1",
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "declined",
+  "delivery_observed": false
+}

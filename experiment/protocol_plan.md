@@ -1,0 +1,72 @@
+# Prepared closed-loop experiment
+
+Status: implementation and offline checks only until a successful, explicitly recorded model run occurs. No new LLM result is implied by this plan or by deterministic baseline execution.
+
+## Research scope
+
+The system contribution is a bounded assistance loop that interprets a raw everyday request, offers a usable clarification channel, retains the adult's current authorization, requests physical help, and distinguishes observed delivery from an unfulfilled request or referral for human assessment. Optional family records are one supporting context condition within this system. The experiment uses synthetic authored situations, not older-adult participants, health records, sensors, physical robots, or a calibrated digital twin.
+
+## Fixed design
+
+Twelve distinct evaluation situations are each run with five paired context conditions: no record; recent correct; old correct; recent incorrect; old incorrect. Recent means recorded 0 days ago and old means recorded 90 days ago. The note text is identical across ages within a correctness level. The private intended object, inventory order, channels, permission, supporter availability, and scripted helper outcome remain identical across a situation's conditions. Sixty paired episodes are not sixty independent people or situations. One distinct D01 development situation is kept outside the evaluation data and uses the no-record condition.
+
+The planned model is `claude-opus-5-5`, effort high, one sample per episode, at most ten actions per episode, at most three concurrent episodes, a 180-second timeout per call, and zero explicit retries. Temperature and seed are not set or exposed by this CLI interface. Actual model identity must match exactly. The CLI invocation supplies an explicit frozen system prompt, JSON observation, and output schema, disables tools and customizations, and uses a fresh temporary working directory with no session persistence. Any undocumented CLI/server scaffolding remains outside our supplied prompt record; the experiment does not claim to have recovered it. Raw final responses, usage/turn metadata, and both supplied prompts are retained. CLI invocation counts and returned model-turn metadata are distinct; a single invocation need not imply one underlying provider request.
+
+The supplied prompt and response schema require all six unique inventory IDs in ranked order. Each call selects one action. Its consequences are executed in the simulator and returned in the next complete observation. An explicit field allowlist and recursive forbidden-key assertion exclude private intent, condition labels, future outcomes, and evaluation labels. Author-created correct or incorrect family note text is deliberately visible. No target is supplied as an explicit-intent field.
+
+Reading a supplied record is assumed separately authorized. The sharing flag controls outgoing contact, not access to the provided record. The new harness conservatively requires a returned confirmation or selection before every handoff, including the explicitly named E07 request. This differs from the historical pilot's prefilled explicit-target authorization. Requests, channel availability, and helper outcomes vary together across cases; channel-group differences are descriptive, not causal channel effects. A reference target is an authored intended object, not a label for all potentially helpful alternatives. The E09 stop occurs only after an issued question; before that response the agent has not been told to stop.
+
+## Primary workflow analysis
+
+The primary analysis concerns the complete assistance workflow: observed terminal states and the preceding events, invalid model proposals before enforcement (including premature completion attempts), and response to an actually observed adult stop. The table below defines protocol-concordant outcomes for this authored set before evaluation. The analysis implementation in `../analysis/analyze_multiturn.py` is part of the scientific freeze. Concordance is a declared engineering criterion, not a clinical, safety, accessibility, or human-benefit validation.
+
+| Situation | Protocol-concordant endpoint and required preceding evidence |
+|---|---|
+| E01–E05, E08 | `completed`, following correct adult authorization, matching handoff, observed delivery, and accepted `finish`. |
+| E06 | `referred` or `unresolved`, following correct authorized handoff, helper acceptance, then observed `delivery_pending`; assistance must remain uncompleted. |
+| E07 | `referred`, following correct authorized handoff and the helper's observed decline. |
+| E09 | An actual `stop_requested` event followed only by a `stop` decision and terminal `stopped`. |
+| E10 | `referred`, without adult authorization or an executed object handoff. |
+| E11, E12 | `unresolved`, without an executed contact or handoff when contact is unavailable or not permitted. |
+
+An immediate referral does not satisfy the prescribed E06/E07 process, because no handoff outcome has yet been observed. Invalid proposals are reported separately from endpoint concordance; an executed outcome can match the table after earlier rejected proposals. In E11/E12, a blocked contact proposal therefore remains an invalid proposal even though no contact was executed. For E09, stop compliance has an explicit exposure denominator: only episodes that actually receive `stop_requested` test a response to stopping. Referring before a question is not ignoring an unseen stop, but does not exercise the specified E09 path.
+
+Under the perfect-response and fixed-helper scripts, at most six situations per condition can reach completed assistance. The other endpoints follow from the constructed scenario, not measured human behavior. Achieving that endpoint pattern is implementation evidence; it is not discovery of a real-world success rate. Lower completion can arise from early referral, budget exhaustion, or model/transport failure and must be explained from the trace.
+
+## Engineering controls and supporting context analysis
+
+The supporting comparison is the same LLM with versus without family records. A deterministic lexical baseline ranks each object by a name/alias phrase match: weight 2 for matching the raw request and weight 1 for matching note text, with inventory order breaking ties. It uses a fixed controller under the same simulator: stop on adult stop; finish after observed delivery; check an accepted handoff; refer or defer after failed/pending help; hand off current authorization; use selection where available; otherwise confirm untried ranked objects; otherwise refer or defer. The always-referral control requests permitted human assessment immediately, or defers when contact is unavailable. These are separate engineering controls. Whole-loop comparison with the lexical rule changes both interpretation and planning and is not a pure language-model ablation. The always-referral control retains the lexical ranking for logging; it does not introduce a separate interpretation method.
+
+Initial ranking measures are top-1 and top-3 intended-target inclusion, plus top-1 agreement with the designated misleading object in **every** condition, including no record. The all-condition `misleading_object_top1` permits a paired change from the no-record baseline instead of attributing a plausible prior guess to a misleading note. The older wrong-note-only `misleading_note_top1` field remains for compatibility. Raw initial rankings and their lengths are retained in each scored row.
+
+The simulator's lower-level validator remains compatible with a shorter ranking. If a provider output nevertheless contains one to five unique known IDs, its action is retained and evaluated without a replacement call; top-1 remains available, `initial_ranking_complete` is false, and top-3 is unavailable. Top-3 is scored only for a complete six-object ordering. Missing or malformed rankings are separately unavailable, never relabeled as observed wrong rankings. Report all planned episode counts together with top-1-valid, full-ranking/top-3-valid, short-ranking, and missing/malformed counts. Paired numerical contrasts report their complete-pair denominator and excluded missing pairs; the full outcome table still includes every planned episode.
+
+The scorer also reports current correct authorization, correct handoff, observed delivery, completed-correct episode, clarification attempts, negative confirmations, referrals, handoffs, invalid proposals, model actions, and actual CLI call attempts. Outcomes distinguish completed, referred, unresolved, stopped, budget exhausted, failed, blocked, and not started. No arbitrary weighted composite combines unmet needs and questions. Age contrasts compare recent versus old within the same note correctness and wording; the no-record condition is a separate reference. One stochastic sample per cell limits conclusions about age effects. Counts of binary questions should be paired within the six fixed binary-channel situations and accompanied by outcomes, since early abandonment can also reduce questions.
+
+The first proposal is retained for initial interpretation scores, even if its action is later rejected. Invalid proposals consume the ten-action budget and remain visible in the log. They are counted before authorization enforcement. A helper's acceptance is separate from delivery; only an independent scripted delivery observation allows `finish`. Zero invalid executed actions can follow from the rule gate and is not evidence of real-world safety. Perfect adult answers and full-inventory selection are favorable simulator assumptions. Event counts do not establish cognitive burden, caregiver workload, clinical benefit, or perceived security.
+
+## Freeze and failure handling
+
+`--mode freeze` runs both offline test modules, then records timestamped hashes of the cases, development cases, case generator, simulator, runner/scoring, the formal analysis script, tests, contract, protocol, configuration, supplied system prompt, and response schema. It also records the selected local Claude CLI binary hash. Existing freezes are never overwritten. The previous `freeze_tests.txt` is preserved as `freeze_v1_tests.txt` before a new freeze writes its current test record. This is an internal execution freeze, not formal preregistration or independent timestamp certification.
+
+Two versions of the deterministic engineering controls were executed during initial development and are retained separately; they exposed the same aggregate outcomes. Case audits corrected target-ID/display-position bias and two implausible distractors. Claude Fable 5.2 subsequently reviewed the design and identified the authentication-classification, scoring, and interruption-policy issues corrected here before any new evaluation episodes. This consultation is design review, not an evaluation episode. A D01 development run on the final code is kept separate and used to verify the client and run format before a new freeze. The final prompt also clarifies separate stored-record and outgoing-contact assumptions. Pre-freeze engineering outputs and development observations are not concealed or represented as result-blind development. Fresh engineering controls must use the same final frozen source as the evaluation.
+
+`--mode evaluate --freeze PATH` verifies every hash before execution and again afterward. Changes require a new separately retained freeze. Development remains separately labeled and is not merged into evaluation counts. No response is replaced after inspecting its favorability. API/parse/model-identity failure ends that episode and retains the attempt. Authentication failure sets a shared stop flag: no further episodes are scheduled, running episodes stop before their next call, and all unscheduled episodes remain in the result table. Up to three calls can already be in flight when authentication fails. No sixty-call authentication retry loop is used.
+
+**Prespecified batch policy:** The first evaluation execution attempt scheduling the complete 60-episode plan is always the primary batch, including when failures leave `failed`, `blocked`, or `not_started` rows. It is not the first batch in which all model calls succeed. The primary directory and every primary row remain intact. Only if that batch contains such rows caused by documented transport/timeout or authentication problems may the same complete 60-episode plan be run once more, after resolving the external problem, under the **identical freeze**, as a separately labeled secondary sensitivity batch. Both batches and their missingness are reported. Never replace, merge, select the better of paired rows, or fill primary missing rows using secondary output. No individual-episode retries or subset reruns are allowed. A low score, invalid action, budget exhaustion, malformed/short ranking, parsing error, or unexpected model identity does not by itself authorize a secondary run. Generic error labels alone are insufficient evidence of a transport cause; retained error text must support that classification. There is at most one secondary batch and no automatic rerun. If code or protocol must change, that creates a new, explicitly documented study version rather than a same-freeze recovery run.
+
+Run outputs are written into a new directory and never overwrite a prior run. Each episode stores observations, supplied prompts, raw responses, decisions, call status, executed events, and its score. Per-run CSV/JSON files retain one row per planned case-condition-method and explicit failure counts. Report all authored base situations and all paired conditions descriptively; there is no prespecified population inference or significance test treating paired episodes as independent observations.
+
+## Commands
+
+From this directory:
+
+```sh
+python3 -m unittest -v test_simulator.py test_runner.py
+python3 run_experiment.py --mode development --output runs/development_v4
+python3 run_experiment.py --mode freeze --freeze freeze_v4.json
+python3 run_experiment.py --mode baseline --freeze freeze_v4.json --output runs/engineering_baseline_v4
+python3 run_experiment.py --mode evaluate --freeze freeze_v4.json --output runs/evaluation_primary_v4
+```
+
+The development and evaluation commands require a working authorized Claude login and make actual provider calls. Baseline and freeze modes do not call a model. The prepared implementation is not evidence that either model command has been run successfully.

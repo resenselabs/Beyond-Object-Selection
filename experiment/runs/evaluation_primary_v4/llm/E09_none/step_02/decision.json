@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o6",
+    "o4",
+    "o2",
+    "o1",
+    "o5"
+  ],
+  "action": "stop",
+  "object_id": null,
+  "reason": "The adult asked to stop when the choices were shown. That cancels the request, so no other action is allowed. Nothing was selected, authorized, handed off or delivered. The ranking is only a guess. \"Old friend\" and \"quiet\" point most to the radio, then the favorite book, then other things that make sound."
+}

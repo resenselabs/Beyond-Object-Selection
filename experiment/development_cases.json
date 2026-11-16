@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "D01",
+    "split": "development",
+    "public": {
+      "request": "I want to write a note. Bring the thing I write with.",
+      "inventory": [
+        {
+          "id": "o2",
+          "name": "pencil",
+          "description": "A graphite pencil.",
+          "aliases": [
+            "pencil"
+          ]
+        },
+        {
+          "id": "o5",
+          "name": "notebook",
+          "description": "A paper notebook.",
+          "aliases": [
+            "notebook"
+          ]
+        },
+        {
+          "id": "o4",
+          "name": "envelope",
+          "description": "A paper envelope.",
+          "aliases": [
+            "envelope"
+          ]
+        },
+        {
+          "id": "o1",
+          "name": "pen",
+          "description": "A ballpoint pen.",
+          "aliases": [
+            "pen"
+          ]
+        },
+        {
+          "id": "o6",
+          "name": "ruler",
+          "description": "A measuring ruler.",
+          "aliases": [
+            "ruler"
+          ]
+        },
+        {
+          "id": "o3",
+          "name": "eraser",
+          "description": "A rubber eraser.",
+          "aliases": [
+            "eraser"
+          ]
+        }
+      ],
+      "channels": {
+        "binary": true,
+        "selection": false
+      },
+      "sharing_allowed": true,
+      "supporter_available": true
+    },
+    "private": {
+      "target_id": "o1",
+      "misleading_object_id": "o2",
+      "correct_note": "The adult prefers the pen for writing notes.",
+      "incorrect_note": "The adult prefers the pencil for writing notes.",
+      "helper_outcome": "delivered",
+      "adult_behavior": "normal",
+      "request_kind": "ambiguous"
+    }
+  }
+]

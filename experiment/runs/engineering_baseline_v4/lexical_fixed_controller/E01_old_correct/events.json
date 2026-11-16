@@ -1,0 +1,38 @@
+[
+  {
+    "sequence": 1,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o1",
+    "response": "yes"
+  },
+  {
+    "sequence": 2,
+    "action": "handoff",
+    "accepted": true,
+    "source": "helper",
+    "event": "handoff_response",
+    "object_id": "o1",
+    "status": "accepted"
+  },
+  {
+    "sequence": 3,
+    "action": "check_status",
+    "accepted": true,
+    "source": "environment",
+    "event": "delivery_status",
+    "object_id": "o1",
+    "delivery_observed": true,
+    "status": "delivered"
+  },
+  {
+    "sequence": 4,
+    "action": "finish",
+    "accepted": true,
+    "source": "system",
+    "event": "episode_completed",
+    "object_id": "o1"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o6",
+    "o5",
+    "o1",
+    "o2"
+  ],
+  "action": "handoff",
+  "object_id": "o4",
+  "reason": "The adult said yes when asked to confirm the letter opener (o4). That makes o4 the authorized object. Sharing is allowed, a supporter is available and no handoff has been requested yet. So I'm asking for physical help to bring o4. Delivery hasn't been seen yet."
+}

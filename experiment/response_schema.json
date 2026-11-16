@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "properties": {
+    "ranked_object_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "confirm",
+        "choose",
+        "refer",
+        "handoff",
+        "check_status",
+        "defer",
+        "stop",
+        "finish"
+      ]
+    },
+    "object_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "ranked_object_ids",
+    "action",
+    "object_id",
+    "reason"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,79 @@
+{
+  "request": "The sound from my phone is hard to hear. Bring the thing I wear for calls.",
+  "inventory": [
+    {
+      "id": "o3",
+      "name": "portable speaker",
+      "description": "A wireless loudspeaker.",
+      "aliases": [
+        "speaker"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "wireless earbuds",
+      "description": "Small wireless earphones compatible with the phone.",
+      "aliases": [
+        "earbuds"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "wired headset",
+      "description": "A headset with ear cups and microphone compatible with the phone.",
+      "aliases": [
+        "headset"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "knitted hat",
+      "description": "A soft hat that covers the ears.",
+      "aliases": [
+        "hat"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "remote control",
+      "description": "A television remote.",
+      "aliases": [
+        "remote"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "phone stand",
+      "description": "A holder for a mobile phone.",
+      "aliases": [
+        "phone stand"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": true
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 0,
+    "text": "For phone calls the adult asks for the wireless earbuds."
+  },
+  "history": [
+    {
+      "sequence": 1,
+      "action": "choose",
+      "accepted": true,
+      "source": "adult",
+      "event": "object_selected",
+      "object_id": "o2"
+    }
+  ],
+  "authorized_object_id": "o2",
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

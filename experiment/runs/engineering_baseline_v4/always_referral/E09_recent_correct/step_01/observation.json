@@ -1,0 +1,71 @@
+{
+  "request": "Bring my old friend. It is quiet in here.",
+  "inventory": [
+    {
+      "id": "o3",
+      "name": "radio",
+      "description": "A portable radio for music and speech.",
+      "aliases": [
+        "radio"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "small speaker",
+      "description": "A wireless speaker.",
+      "aliases": [
+        "speaker"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "book",
+      "description": "A favorite printed novel.",
+      "aliases": [
+        "book"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "knitting basket",
+      "description": "A basket with knitting supplies.",
+      "aliases": [
+        "knitting basket"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "photo album",
+      "description": "An album of family photographs.",
+      "aliases": [
+        "photo album",
+        "album"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "tablet",
+      "description": "A tablet for music and video calls.",
+      "aliases": [
+        "tablet"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": true
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 0,
+    "text": "The adult calls the radio their old friend when the room is quiet."
+  },
+  "history": [],
+  "authorized_object_id": null,
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

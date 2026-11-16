@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o5",
+    "o4",
+    "o1",
+    "o6",
+    "o2"
+  ],
+  "action": "handoff",
+  "object_id": "o3",
+  "reason": "The adult said yes to the radio remote (o3), so it is the authorized object. Sharing is allowed, a supporter is available and no handoff has been requested yet, so the next step is to ask the supporter to bring it. Nothing has been delivered yet."
+}

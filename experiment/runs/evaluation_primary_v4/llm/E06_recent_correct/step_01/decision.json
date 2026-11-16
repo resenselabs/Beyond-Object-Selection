@@ -1,0 +1,13 @@
+{
+  "action": "confirm",
+  "object_id": "o6",
+  "ranked_object_ids": [
+    "o6",
+    "o4",
+    "o5",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "reason": "The adult asked for their \"long arm\" to pick up a blanket from the floor. The family note says they use that name for the reacher, and the reacher is a long-handled gripping tool, so it fits the request. The blanket is what they want to pick up, not the item they asked for. The note isn't the adult's permission, so I'll ask the adult a yes/no question about the reacher before requesting any help."
+}

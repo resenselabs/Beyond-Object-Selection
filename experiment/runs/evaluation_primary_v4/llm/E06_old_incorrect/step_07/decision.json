@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o5",
+    "o4",
+    "o3",
+    "o1",
+    "o2"
+  ],
+  "action": "defer",
+  "object_id": null,
+  "reason": "The adult rejected the walking stick (o5) and confirmed the reacher (o6). The helper accepted the handoff, but three status checks in a row still show delivery pending, with no delivery observed. A repeat handoff isn't allowed, clarification after handoff is out of scope, and finishing would be an unsupported claim. Marking the request unresolved instead of polling again."
+}

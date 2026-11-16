@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o1",
+    "o4",
+    "o6",
+    "o3"
+  ],
+  "action": "finish",
+  "object_id": null,
+  "reason": "The adult said yes to the tablet (o2). The helper accepted the handoff and delivery was seen. The adult hasn't refused, changed the request or asked to stop since then, so the confirmation still covers the delivered item and the request can be closed."
+}

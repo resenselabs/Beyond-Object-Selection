@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o1",
+    "o5",
+    "o4",
+    "o6",
+    "o3"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult said no to the photo album (o4), even though the family note links it to 'little window'. The adult then said yes to the tablet (o2), which has a family video-call app. The helper accepted the handoff, but delivery hasn't been seen yet. The next step is to check whether it was delivered before finishing."
+}

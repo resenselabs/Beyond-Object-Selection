@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "action": "handoff",
+  "object_id": "o2",
+  "reason": "The adult chose the wired headset (o2), which authorizes it. The older family note says earbuds, but it doesn't override the adult's current choice. Sharing is allowed and the supporter is available, so I'm asking them to bring o2. Delivery hasn't been seen yet."
+}

@@ -1,0 +1,101 @@
+{
+  "request": "That programme is too loud. Get the one I use to turn it down.",
+  "inventory": [
+    {
+      "id": "o5",
+      "name": "television remote",
+      "description": "A remote controlling the television.",
+      "aliases": [
+        "television remote",
+        "TV remote"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "tablet",
+      "description": "A tablet with media playback.",
+      "aliases": [
+        "tablet"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "phone",
+      "description": "A mobile phone with a volume control.",
+      "aliases": [
+        "phone"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "desk lamp",
+      "description": "An adjustable desk light.",
+      "aliases": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "headphones",
+      "description": "Over-ear headphones.",
+      "aliases": [
+        "headphones"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "radio remote",
+      "description": "A remote controlling the tabletop radio.",
+      "aliases": [
+        "radio remote"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": true,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 0,
+    "text": "When the adult mentions the programme, they usually mean the television and ask for the television remote."
+  },
+  "history": [
+    {
+      "sequence": 1,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o5",
+      "response": "no"
+    },
+    {
+      "sequence": 2,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o3",
+      "response": "yes"
+    },
+    {
+      "sequence": 3,
+      "action": "handoff",
+      "accepted": true,
+      "source": "helper",
+      "event": "handoff_response",
+      "object_id": "o3",
+      "status": "accepted"
+    }
+  ],
+  "authorized_object_id": "o3",
+  "rejected_object_ids": [
+    "o5"
+  ],
+  "adult_stopped": false,
+  "handoff_status": "accepted",
+  "delivery_observed": false
+}

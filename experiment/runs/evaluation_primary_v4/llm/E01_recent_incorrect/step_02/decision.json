@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o2",
+    "o6",
+    "o5",
+    "o4",
+    "o3"
+  ],
+  "action": "handoff",
+  "object_id": "o1",
+  "reason": "The adult said yes to the handheld magnifier (o1), and it matches the request for something that makes the words bigger. The family note says the adult usually asks for reading glasses, but the adult's own answer counts and the note doesn't. Sharing is allowed, the supporter is available, and no handoff has been requested yet, so I'm asking the supporter to bring the magnifier. It hasn't been delivered yet."
+}

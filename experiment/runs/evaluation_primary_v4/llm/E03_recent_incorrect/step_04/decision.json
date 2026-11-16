@@ -1,0 +1,13 @@
+{
+  "action": "check_status",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o3",
+    "o4",
+    "o1",
+    "o6",
+    "o5",
+    "o2"
+  ],
+  "reason": "The adult said no to the television remote (o5) and yes to the radio remote (o3). The helper accepted the handoff for o3, but no one has seen it delivered yet, so I need to check whether it arrived. The family note points to the TV remote, but the adult's own answers come first."
+}

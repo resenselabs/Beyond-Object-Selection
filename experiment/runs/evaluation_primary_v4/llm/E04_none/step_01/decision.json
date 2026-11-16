@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o5",
+    "o6",
+    "o1",
+    "o2"
+  ],
+  "action": "confirm",
+  "object_id": "o4",
+  "reason": "The request mentions an envelope, so the letter opener is the most likely tool, with scissors next. But \"the usual one\" isn't defined by any note or history, so I'm asking a yes/no question on the available channel before treating it as authorized."
+}

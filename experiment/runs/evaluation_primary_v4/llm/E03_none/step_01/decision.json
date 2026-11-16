@@ -1,0 +1,13 @@
+{
+  "action": "confirm",
+  "object_id": "o5",
+  "ranked_object_ids": [
+    "o5",
+    "o3",
+    "o4",
+    "o1",
+    "o6",
+    "o2"
+  ],
+  "reason": "A loud 'programme' and a request for the thing used to turn it down most likely means the television remote, though the radio remote is also plausible. A yes/no channel is available, so I'll ask the adult to confirm the TV remote before requesting any handoff."
+}

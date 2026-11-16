@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o5",
+    "o2",
+    "o3",
+    "o4",
+    "o6",
+    "o1"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "\"The thing I wear for calls\" could mean the wireless earbuds or the wired headset. The family note suggests the earbuds, but it doesn't count as the adult's authorization. The yes/no channel is unavailable and the selection channel is available, so I'm showing the inventory for the adult to choose before any handoff."
+}

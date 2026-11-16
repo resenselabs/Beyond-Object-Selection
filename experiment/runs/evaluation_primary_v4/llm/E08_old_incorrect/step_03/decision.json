@@ -1,0 +1,13 @@
+{
+  "action": "check_status",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "reason": "The adult picked the wired headset (o2) and the helper accepted the handoff, but no one has seen it delivered yet. Accepting the task doesn't mean it was delivered, so the next step is to check whether it arrived. The family note mentions earbuds, but the adult's own choice takes priority."
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o4",
+    "o5",
+    "o6",
+    "o2",
+    "o3"
+  ],
+  "action": "handoff",
+  "object_id": "o1",
+  "reason": "The adult selected the reading glasses (o1), so that is their current authorization. The family note says 'reading glasses' sometimes means distance glasses, but a note can't override the adult's own choice. Sharing is allowed and a supporter is available, so I'm asking them to bring o1. Delivery hasn't been observed yet."
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o1",
+    "o4",
+    "o6",
+    "o5",
+    "o2"
+  ],
+  "action": "handoff",
+  "object_id": "o3",
+  "reason": "The adult said no to the television remote (o5) and yes to the radio remote (o3), so o3 is the approved object. That answer outranks the family note's guess about the TV. Sharing is allowed, a supporter is available and no handoff has been requested yet, so this asks for help bringing o3. Delivery hasn't been observed yet."
+}

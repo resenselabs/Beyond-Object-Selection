@@ -1,0 +1,13 @@
+{
+  "action": "finish",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "reason": "The adult picked the wired headset (o2) themselves. The helper accepted the handoff, and delivery of o2 was observed. The adult hasn't changed their choice, so it still matches what was delivered. The family note mentions earbuds, but the adult's own choice overrides it."
+}

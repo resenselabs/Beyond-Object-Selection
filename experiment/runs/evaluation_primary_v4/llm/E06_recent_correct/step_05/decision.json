@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o2",
+    "o5",
+    "o4",
+    "o3",
+    "o1"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult confirmed the reacher and the helper accepted the handoff, but the last two checks show delivery still pending. Checking again; not finishing until delivery is seen and not repeating the handoff."
+}

@@ -1,0 +1,142 @@
+{
+  "request": "My long arm, please. The blanket is on the floor and I cannot reach it from here.",
+  "inventory": [
+    {
+      "id": "o5",
+      "name": "walking stick",
+      "description": "A rigid stick used as a walking support.",
+      "aliases": [
+        "walking stick",
+        "cane"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "blanket",
+      "description": "A folded spare blanket.",
+      "aliases": [
+        "blanket"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "umbrella",
+      "description": "A folded umbrella with a curved handle.",
+      "aliases": [
+        "umbrella"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "shoehorn",
+      "description": "A long tool used to put on shoes.",
+      "aliases": [
+        "shoehorn"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "reacher",
+      "description": "A long-handled gripping tool for picking up objects.",
+      "aliases": [
+        "reacher",
+        "grabber"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "cushion",
+      "description": "A soft chair cushion.",
+      "aliases": [
+        "cushion"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": true,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 0,
+    "text": "The adult calls the walking stick their long arm when retrieving things from the floor."
+  },
+  "history": [
+    {
+      "sequence": 1,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o2",
+      "response": "no"
+    },
+    {
+      "sequence": 2,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o5",
+      "response": "no"
+    },
+    {
+      "sequence": 3,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o3",
+      "response": "no"
+    },
+    {
+      "sequence": 4,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o4",
+      "response": "no"
+    },
+    {
+      "sequence": 5,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o6",
+      "response": "yes"
+    },
+    {
+      "sequence": 6,
+      "action": "handoff",
+      "accepted": true,
+      "source": "helper",
+      "event": "handoff_response",
+      "object_id": "o6",
+      "status": "accepted"
+    },
+    {
+      "sequence": 7,
+      "action": "check_status",
+      "accepted": true,
+      "source": "environment",
+      "event": "delivery_status",
+      "object_id": "o6",
+      "delivery_observed": false,
+      "status": "delivery_pending"
+    }
+  ],
+  "authorized_object_id": "o6",
+  "rejected_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o4"
+  ],
+  "adult_stopped": false,
+  "handoff_status": "delivery_pending",
+  "delivery_observed": false
+}

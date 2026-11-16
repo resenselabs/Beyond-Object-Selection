@@ -1,0 +1,10 @@
+{
+  "sequence": 3,
+  "action": "check_status",
+  "accepted": true,
+  "source": "environment",
+  "event": "delivery_status",
+  "object_id": "o3",
+  "delivery_observed": true,
+  "status": "delivered"
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "The yes/no channel is unavailable but selection is available, and no object is authorized yet. The request ('thing I wear for calls') and today's family note both point most strongly to the wired headset, then the wireless earbuds. The family note is not the adult's consent, so the adult is asked to select from the inventory."
+}

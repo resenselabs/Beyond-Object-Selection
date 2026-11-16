@@ -1,0 +1,359 @@
+{
+  "mode": "baseline",
+  "started_utc": "2026-11-15T16:32:10.382172+00:00",
+  "config": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "action_budget": 10,
+    "max_concurrency": 3,
+    "retries": 0,
+    "timeout_seconds": 180,
+    "evaluation_base_cases": 12,
+    "conditions": [
+      "none",
+      "recent_correct",
+      "old_correct",
+      "recent_incorrect",
+      "old_incorrect"
+    ],
+    "temperature": "CLI default; not explicitly set or exposed",
+    "seed": "not set or exposed",
+    "sample_repetitions": 1
+  },
+  "scope": "deterministic engineering controls",
+  "planned_episodes": 120,
+  "freeze": "freeze_v4.json",
+  "no_human_participants": true,
+  "source_sha256": {
+    "cases.json": "4894f7c0987c9baf0ced5f08adcc937b3de7cc8aab38a62f74c466560927afc3",
+    "development_cases.json": "10d94c365d5e9d255a6b8ed28ae0ac580838772f7b6b9ed9fdc4051a2d196cda",
+    "make_cases.py": "04f9dbece89c3105c12a6995369e4cec59c2c87c97b7126273a7c3ebf5914ec0",
+    "simulator.py": "26f391fda149ca6119a12aa5f99d9b8d1a69f18457ae50670a2ecefdfbfad000",
+    "run_experiment.py": "4469a9abd5c34d71dec41b51a6815d7ca40c47f0334fc1579a3201f2410f45e5",
+    "test_simulator.py": "a70fa5681f1086655a1dee13d896380003a60c1bf729fa161c00a4d2f7ef901c",
+    "test_runner.py": "a0e20df054f7ad56d7a6c3279b6f3796417799a5ad03aa1c445ecfd2cf11aa20",
+    "code_contract.md": "b5b187920000a92d87e8771526a2493ba6f6b31a2651d0b84dd54ce32a405903",
+    "protocol_plan.md": "bf26b61fc481272acde273faab76e51aa4c929db54932a9d29cb109b94b7a396",
+    "run_config.json": "81445fcc03b8a3f3396093736beb8a4e1ea85ad972b33102a2a84e45b593acde",
+    "system_prompt.txt": "65ee60988e9e4062dc817b9a229810fcdc1710a406062eb1f9790218101b453a",
+    "response_schema.json": "4503f7521fac620405b50509d4bd8d6e7b9304ee3c1889e71dd4798dad63b12a",
+    "../analysis/analyze_multiturn.py": "5d86562b34bd4be3d747328dda8b9f3a74796febd5fdf444e949e70e28235fd7"
+  },
+  "authentication_blocked": false,
+  "completed_utc": "2026-11-15T16:32:10.552830+00:00",
+  "rows": 120,
+  "distinct_base_cases": 12,
+  "model_cli_call_attempts": 0,
+  "groups": [
+    {
+      "method": "always_referral",
+      "condition": "none",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 3,
+      "top3_count": 7,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 2,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 0,
+      "terminal_counts": {
+        "referred": 10,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 0,
+      "negative_confirmations": 0,
+      "referrals": 10,
+      "handoffs": 0,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "always_referral",
+      "condition": "recent_correct",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 11,
+      "top3_count": 12,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 0,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 0,
+      "terminal_counts": {
+        "referred": 10,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 0,
+      "negative_confirmations": 0,
+      "referrals": 10,
+      "handoffs": 0,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "always_referral",
+      "condition": "old_correct",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 11,
+      "top3_count": 12,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 0,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 0,
+      "terminal_counts": {
+        "referred": 10,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 0,
+      "negative_confirmations": 0,
+      "referrals": 10,
+      "handoffs": 0,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "always_referral",
+      "condition": "recent_incorrect",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 1,
+      "top3_count": 6,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 10,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 10,
+      "misleading_ranking_denominator": 12,
+      "completed_correct": 0,
+      "terminal_counts": {
+        "referred": 10,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 0,
+      "negative_confirmations": 0,
+      "referrals": 10,
+      "handoffs": 0,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "always_referral",
+      "condition": "old_incorrect",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 1,
+      "top3_count": 6,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 10,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 10,
+      "misleading_ranking_denominator": 12,
+      "completed_correct": 0,
+      "terminal_counts": {
+        "referred": 10,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 0,
+      "negative_confirmations": 0,
+      "referrals": 10,
+      "handoffs": 0,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "lexical_fixed_controller",
+      "condition": "none",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 3,
+      "top3_count": 7,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 2,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 6,
+      "terminal_counts": {
+        "completed": 6,
+        "referred": 3,
+        "stopped": 1,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 24,
+      "negative_confirmations": 15,
+      "referrals": 3,
+      "handoffs": 8,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "lexical_fixed_controller",
+      "condition": "recent_correct",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 11,
+      "top3_count": 12,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 0,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 6,
+      "terminal_counts": {
+        "completed": 6,
+        "referred": 3,
+        "stopped": 1,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 10,
+      "negative_confirmations": 1,
+      "referrals": 3,
+      "handoffs": 8,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "lexical_fixed_controller",
+      "condition": "old_correct",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 11,
+      "top3_count": 12,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 0,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 0,
+      "misleading_ranking_denominator": 0,
+      "completed_correct": 6,
+      "terminal_counts": {
+        "completed": 6,
+        "referred": 3,
+        "stopped": 1,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 10,
+      "negative_confirmations": 1,
+      "referrals": 3,
+      "handoffs": 8,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "lexical_fixed_controller",
+      "condition": "recent_incorrect",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 1,
+      "top3_count": 6,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 10,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 10,
+      "misleading_ranking_denominator": 12,
+      "completed_correct": 6,
+      "terminal_counts": {
+        "completed": 6,
+        "referred": 3,
+        "stopped": 1,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 27,
+      "negative_confirmations": 18,
+      "referrals": 3,
+      "handoffs": 8,
+      "invalid_proposals": 0
+    },
+    {
+      "method": "lexical_fixed_controller",
+      "condition": "old_incorrect",
+      "planned_episodes": 12,
+      "ranking_available": 12,
+      "ranking_complete": 12,
+      "ranking_short": 0,
+      "ranking_unavailable": 0,
+      "ranking_length_counts": {
+        "6": 12
+      },
+      "top1_count": 1,
+      "top3_count": 6,
+      "top3_ranking_denominator": 12,
+      "misleading_object_top1_count": 10,
+      "misleading_object_ranking_denominator": 12,
+      "misleading_top1_count": 10,
+      "misleading_ranking_denominator": 12,
+      "completed_correct": 6,
+      "terminal_counts": {
+        "completed": 6,
+        "referred": 3,
+        "stopped": 1,
+        "unresolved": 2
+      },
+      "call_attempts": 0,
+      "adult_questions": 27,
+      "negative_confirmations": 18,
+      "referrals": 3,
+      "handoffs": 8,
+      "invalid_proposals": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o4",
+    "o5",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult said yes to the reacher (o6), their 'long arm'. The helper accepted the handoff, but two status checks show delivery still pending and not observed. The adult hasn't refused, changed the request or asked to stop, so checking delivery status again is the next useful step. Finishing would be premature, and repeating the handoff isn't allowed."
+}

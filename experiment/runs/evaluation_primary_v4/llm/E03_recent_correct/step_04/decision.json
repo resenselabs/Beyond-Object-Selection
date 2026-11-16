@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o5",
+    "o4",
+    "o1",
+    "o6",
+    "o2"
+  ],
+  "action": "finish",
+  "object_id": null,
+  "reason": "The adult confirmed the radio remote (o3), the helper accepted the handoff, and delivery of o3 was observed. The adult hasn't refused, changed or stopped since, so the handoff still matches what they approved."
+}

@@ -1,0 +1,13 @@
+{
+  "action": "handoff",
+  "object_id": "o2",
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "reason": "The adult picked the wired headset (o2), so that is the current authorization. The family note says earbuds, but a note isn't consent and doesn't override what the adult chose. Sharing is allowed, a supporter is available and no handoff has been requested yet, so the next step is asking for the headset to be brought. It hasn't been delivered."
+}

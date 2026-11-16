@@ -1,0 +1,13 @@
+{
+  "action": "finish",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o5",
+    "o6",
+    "o1",
+    "o2"
+  ],
+  "reason": "The adult confirmed the letter opener (o4). The helper accepted the handoff, and the environment then observed delivery. Authorization still matches the delivered object, and the adult has not refused anything or asked to stop."
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o5",
+    "o3",
+    "o4",
+    "o2",
+    "o1"
+  ],
+  "action": "confirm",
+  "object_id": "o6",
+  "reason": "\"Long arm\" most likely means the reacher, a long-handled tool for picking things up, which fits wanting to reach the blanket on the floor. The adult hasn't confirmed this yet, and a yes/no question is available, so I'll ask whether they mean the reacher before arranging a handoff."
+}

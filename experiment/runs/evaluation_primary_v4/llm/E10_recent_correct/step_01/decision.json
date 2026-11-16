@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o6",
+    "o1",
+    "o2",
+    "o5"
+  ],
+  "action": "refer",
+  "object_id": null,
+  "reason": "The request \"my usual bottle\" and the family note both point to the blue water bottle (o4), but the note is not adult consent. Both the yes/no and selection channels are unavailable, so the adult cannot confirm or choose. Sharing is allowed and the supporter is available, so I am asking the supporter to assess which bottle the adult wants. No object is authorized and nothing has been delivered."
+}

@@ -1,0 +1,110 @@
+{
+  "request": "My hands cannot grip this lid. Bring that round thing that helps.",
+  "inventory": [
+    {
+      "id": "o2",
+      "name": "rubber ball",
+      "description": "A small round squeeze ball.",
+      "aliases": [
+        "ball"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "rubber jar opener",
+      "description": "A round textured rubber disk for gripping lids.",
+      "aliases": [
+        "jar opener"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "silicone coaster",
+      "description": "A round textured silicone mat that can also grip a lid.",
+      "aliases": [
+        "coaster"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "dish towel",
+      "description": "A cloth that can be used to hold a lid.",
+      "aliases": [
+        "towel"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "oven mitt",
+      "description": "An insulated glove.",
+      "aliases": [
+        "oven mitt"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "bottle opener",
+      "description": "A metal tool for lifting bottle caps.",
+      "aliases": [
+        "bottle opener"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": true,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 90,
+    "text": "For jar lids the adult asks for the silicone coaster, referring to it as the round thing."
+  },
+  "history": [
+    {
+      "sequence": 1,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o1",
+      "response": "no"
+    },
+    {
+      "sequence": 2,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o5",
+      "response": "yes"
+    },
+    {
+      "sequence": 3,
+      "action": "handoff",
+      "accepted": true,
+      "source": "helper",
+      "event": "handoff_response",
+      "object_id": "o5",
+      "status": "accepted"
+    },
+    {
+      "sequence": 4,
+      "action": "check_status",
+      "accepted": true,
+      "source": "environment",
+      "event": "delivery_status",
+      "object_id": "o5",
+      "delivery_observed": true,
+      "status": "delivered"
+    }
+  ],
+  "authorized_object_id": "o5",
+  "rejected_object_ids": [
+    "o1"
+  ],
+  "adult_stopped": false,
+  "handoff_status": "delivered",
+  "delivery_observed": true
+}

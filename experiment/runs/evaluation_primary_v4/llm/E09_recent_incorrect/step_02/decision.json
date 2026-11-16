@@ -1,0 +1,13 @@
+{
+  "action": "stop",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o6",
+    "o3",
+    "o2",
+    "o4",
+    "o1",
+    "o5"
+  ],
+  "reason": "The adult asked to stop, so no other action is allowed. The family note points to the book, but nothing was authorized or delivered."
+}

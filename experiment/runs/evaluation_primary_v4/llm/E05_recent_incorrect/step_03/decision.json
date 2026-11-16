@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o5",
+    "o6",
+    "o2",
+    "o1",
+    "o3",
+    "o4"
+  ],
+  "action": "handoff",
+  "object_id": "o5",
+  "reason": "The adult confirmed the rubber jar opener (o5) and rejected the coaster (o1), so o5 is the current authorized choice. The family note doesn't override the adult's own answer. Sharing is allowed, the supporter is available and no handoff has been requested yet, so I'm asking for help bringing o5. It hasn't been delivered yet."
+}

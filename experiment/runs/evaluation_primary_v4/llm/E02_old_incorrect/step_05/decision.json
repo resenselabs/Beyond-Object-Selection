@@ -1,0 +1,13 @@
+{
+  "action": "finish",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o2",
+    "o1",
+    "o5",
+    "o6",
+    "o4",
+    "o3"
+  ],
+  "reason": "The adult said no to the photo album (o4), even though the family note links it to 'little window'. The adult then said yes to the tablet (o2). The tablet was handed off, and delivery was observed. The adult hasn't refused, changed the request or asked to stop since then, so this approval still matches the handoff. Completion can be acknowledged."
+}

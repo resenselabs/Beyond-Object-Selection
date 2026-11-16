@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o6",
+    "o2",
+    "o4",
+    "o3"
+  ],
+  "action": "defer",
+  "object_id": null,
+  "reason": "The adult chose the reading glasses (o1), but the helper declined to bring them and delivery was not seen. The same handoff can't be sent again, and choosing again or asking for an assessment wouldn't get the glasses brought, so the request stays unresolved."
+}

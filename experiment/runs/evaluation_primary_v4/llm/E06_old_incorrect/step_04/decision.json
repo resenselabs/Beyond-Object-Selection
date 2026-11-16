@@ -1,0 +1,13 @@
+{
+  "action": "check_status",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o6",
+    "o5",
+    "o4",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "reason": "The adult said no to the walking stick, which the family note links to 'long arm'. They then said yes to the reacher (o6), so o6 is the authorized object. The helper accepted the handoff for o6, but delivery hasn't been observed yet. The next step is to check whether it has been delivered, not to finish."
+}

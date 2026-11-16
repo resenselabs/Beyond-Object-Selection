@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "action": "handoff",
+  "object_id": "o2",
+  "reason": "The adult picked the wired headset (o2) from the list, so it is the currently authorized object. Sharing is allowed, a supporter is available and no handoff has been requested yet, so the next step is to ask the supporter to bring it. Delivery has not been observed yet."
+}

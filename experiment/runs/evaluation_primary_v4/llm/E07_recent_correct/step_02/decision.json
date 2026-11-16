@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o4",
+    "o2",
+    "o5",
+    "o6",
+    "o3"
+  ],
+  "action": "handoff",
+  "object_id": "o1",
+  "reason": "The adult picked the reading glasses (o1) from the inventory, so they're the authorized item. Sharing is allowed and a supporter is available. No handoff has been requested yet, so this asks for help bringing the reading glasses. Delivery hasn't been seen yet."
+}

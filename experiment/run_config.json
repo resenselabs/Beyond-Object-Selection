@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "action_budget": 10,
+  "max_concurrency": 3,
+  "retries": 0,
+  "timeout_seconds": 180,
+  "evaluation_base_cases": 12,
+  "conditions": [
+    "none",
+    "recent_correct",
+    "old_correct",
+    "recent_incorrect",
+    "old_incorrect"
+  ],
+  "temperature": "CLI default; not explicitly set or exposed",
+  "seed": "not set or exposed",
+  "sample_repetitions": 1
+}

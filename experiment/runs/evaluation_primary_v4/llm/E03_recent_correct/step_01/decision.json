@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o5",
+    "o4",
+    "o1",
+    "o6",
+    "o2"
+  ],
+  "action": "confirm",
+  "object_id": "o3",
+  "reason": "You asked for the item you use to turn the programme down. A family note from today says \"programme\" usually means the tabletop radio, so the radio remote seems most likely. The TV remote is also possible. The note isn't your approval and the yes/no channel is available, so I'm asking you to confirm the radio remote before anything else."
+}

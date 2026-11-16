@@ -1,0 +1,9 @@
+{
+  "sequence": 4,
+  "action": "handoff",
+  "accepted": true,
+  "source": "helper",
+  "event": "handoff_response",
+  "object_id": "o4",
+  "status": "accepted"
+}

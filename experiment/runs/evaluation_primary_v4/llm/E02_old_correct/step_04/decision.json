@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o4",
+    "o1",
+    "o6",
+    "o3"
+  ],
+  "action": "finish",
+  "object_id": null,
+  "reason": "The adult said yes to the tablet (o2). The helper accepted the handoff, and the environment has observed delivery. Authorization still matches the handoff, with no refusal or stop afterward, so the request can be marked complete."
+}

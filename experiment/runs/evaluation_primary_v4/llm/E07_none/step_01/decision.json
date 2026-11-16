@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o2",
+    "o6",
+    "o4",
+    "o3"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "The adult asked for reading glasses (o1), but no item has been approved yet. Yes/no confirmation is unavailable, so the inventory is shown for the adult to select before any handoff."
+}

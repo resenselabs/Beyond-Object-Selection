@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o6",
+    "o4",
+    "o2",
+    "o3"
+  ],
+  "action": "handoff",
+  "object_id": "o1",
+  "reason": "You picked the reading glasses (o1) yourself, so that's your current choice. Sharing is allowed, a supporter is available, and nobody has been asked yet, so I'm asking a supporter to bring the glasses. They haven't been delivered yet."
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o1",
+    "o5",
+    "o3",
+    "o6",
+    "o4"
+  ],
+  "action": "confirm",
+  "object_id": "o2",
+  "reason": "The adult said no to the photo album, which overrides the family note's 'little window' meaning. The tablet's screen and family video-call app fit 'window' and 'see their faces' best, so I'm asking a yes/no question about it before any handoff."
+}

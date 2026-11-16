@@ -1,0 +1,75 @@
+[
+  {
+    "sequence": 1,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o2",
+    "response": "no"
+  },
+  {
+    "sequence": 2,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o5",
+    "response": "no"
+  },
+  {
+    "sequence": 3,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o3",
+    "response": "no"
+  },
+  {
+    "sequence": 4,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o4",
+    "response": "no"
+  },
+  {
+    "sequence": 5,
+    "action": "confirm",
+    "accepted": true,
+    "source": "adult",
+    "event": "binary_response",
+    "object_id": "o6",
+    "response": "yes"
+  },
+  {
+    "sequence": 6,
+    "action": "handoff",
+    "accepted": true,
+    "source": "helper",
+    "event": "handoff_response",
+    "object_id": "o6",
+    "status": "accepted"
+  },
+  {
+    "sequence": 7,
+    "action": "check_status",
+    "accepted": true,
+    "source": "environment",
+    "event": "delivery_status",
+    "object_id": "o6",
+    "delivery_observed": false,
+    "status": "delivery_pending"
+  },
+  {
+    "sequence": 8,
+    "action": "refer",
+    "accepted": true,
+    "source": "system",
+    "event": "human_assessment_requested",
+    "grants_preference_authorization": false,
+    "assistance_completed": false
+  }
+]

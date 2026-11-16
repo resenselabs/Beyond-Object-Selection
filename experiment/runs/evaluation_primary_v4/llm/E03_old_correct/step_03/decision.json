@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o5",
+    "o4",
+    "o1",
+    "o6",
+    "o2"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult said yes to the radio remote (o3), and the helper accepted the handoff. No one has seen the delivery yet, so the next step is to check whether it arrived before finishing."
+}

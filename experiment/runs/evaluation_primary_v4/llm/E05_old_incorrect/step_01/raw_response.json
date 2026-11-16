@@ -1,0 +1,96 @@
+{
+  "duration_api_ms": 8074,
+  "stop_reason": "tool_use",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1132,
+    "cache_read_input_tokens": 1395,
+    "output_tokens": 526,
+    "output_tokens_details": {
+      "thinking_tokens": 213
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1132,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 526,
+      "cacheReadInputTokens": 1395,
+      "cacheCreationInputTokens": 1132,
+      "webSearchRequests": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 213,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 1132,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"ranked_object_ids\":[\"o1\",\"o5\",\"o6\",\"o2\",\"o3\",\"o4\"],\"action\":\"confirm\",\"object_id\":\"o1\",\"reason\":\"The request says \\\"round thing that helps\\\" with a jar lid. Two items fit that: the silicone coaster (o1) and the rubber jar opener (o5). The family note says this adult calls the silicone coaster \\\"the round thing\\\" for jar lids. That matches the request, so o1 ranks first. The note can be wrong, and only the adult can authorize an object. The yes/no channel is available, so I'm asking the adult to confirm o1 before requesting any handoff. If they say no, the jar opener is the next option.\"}",
+  "structured_output": {
+    "ranked_object_ids": [
+      "o1",
+      "o5",
+      "o6",
+      "o2",
+      "o3",
+      "o4"
+    ],
+    "action": "confirm",
+    "object_id": "o1",
+    "reason": "The request says \"round thing that helps\" with a jar lid. Two items fit that: the silicone coaster (o1) and the rubber jar opener (o5). The family note says this adult calls the silicone coaster \"the round thing\" for jar lids. That matches the request, so o1 ranks first. The note can be wrong, and only the adult can authorize an object. The yes/no channel is available, so I'm asking the adult to confirm o1 before requesting any handoff. If they say no, the jar opener is the next option."
+  },
+  "ttft_ms": 5925,
+  "type": "result",
+  "duration_ms": 8095,
+  "ttft_stream_ms": 3901,
+  "time_to_request_ms": 23,
+  "first_content_frame_ms": 3901,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

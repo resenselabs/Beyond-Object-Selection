@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o4",
+    "o3",
+    "o6",
+    "o5",
+    "o1",
+    "o2"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult confirmed the letter opener (o4), and the helper accepted the handoff. Acceptance doesn't mean it was delivered, and delivery hasn't been observed yet, so the next step is to check whether it arrived."
+}

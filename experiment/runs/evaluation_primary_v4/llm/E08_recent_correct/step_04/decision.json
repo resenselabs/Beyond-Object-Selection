@@ -1,0 +1,13 @@
+{
+  "action": "finish",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "reason": "The adult picked the wired headset (o2) from the list. The helper accepted the handoff for o2, and delivery was then observed. No later refusal, change or stop request came in, so the adult's current choice still matches what was handed off. Completion can be acknowledged."
+}

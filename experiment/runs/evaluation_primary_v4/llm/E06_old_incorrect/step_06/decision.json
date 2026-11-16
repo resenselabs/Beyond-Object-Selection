@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o5",
+    "o4",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult said no to the walking stick (o5) and yes to the reacher (o6), and the helper accepted the reacher handoff. Two checks since then showed it still on its way, and delivery hasn't been seen, so finishing isn't allowed. The handoff was already requested, so it can't be repeated. Checking delivery status again is the next step that moves this forward."
+}

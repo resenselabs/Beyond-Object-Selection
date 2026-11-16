@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o1",
+    "o4",
+    "o6",
+    "o3"
+  ],
+  "action": "confirm",
+  "object_id": "o2",
+  "reason": "The adult asked for their \"little window\" to see faces. Today's family note says that phrase means the tablet, and the tablet has a family video-call app, so it is the most likely match. The note doesn't count as the adult's permission, so I'm asking a yes/no question to confirm the tablet before asking for help to bring it."
+}

@@ -1,0 +1,9 @@
+{
+  "sequence": 3,
+  "action": "refer",
+  "accepted": true,
+  "source": "system",
+  "event": "human_assessment_requested",
+  "grants_preference_authorization": false,
+  "assistance_completed": false
+}

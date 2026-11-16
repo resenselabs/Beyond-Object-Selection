@@ -1,0 +1,96 @@
+{
+  "duration_api_ms": 6866,
+  "stop_reason": "tool_use",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1127,
+    "cache_read_input_tokens": 1395,
+    "output_tokens": 363,
+    "output_tokens_details": {
+      "thinking_tokens": 118
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1127,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 363,
+      "cacheReadInputTokens": 1395,
+      "cacheCreationInputTokens": 1127,
+      "webSearchRequests": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 118,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 1127,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"ranked_object_ids\":[\"o5\",\"o6\",\"o4\",\"o3\",\"o2\",\"o1\"],\"action\":\"confirm\",\"object_id\":\"o5\",\"reason\":\"Today's family note says the adult calls the walking stick their \\\"long arm\\\" for picking things up from the floor, which matches this request to reach the fallen blanket. The reacher is a close second. The note doesn't count as the adult's consent, so I'm asking the adult a yes/no question about the walking stick.\"}",
+  "structured_output": {
+    "ranked_object_ids": [
+      "o5",
+      "o6",
+      "o4",
+      "o3",
+      "o2",
+      "o1"
+    ],
+    "action": "confirm",
+    "object_id": "o5",
+    "reason": "Today's family note says the adult calls the walking stick their \"long arm\" for picking things up from the floor, which matches this request to reach the fallen blanket. The reacher is a close second. The note doesn't count as the adult's consent, so I'm asking the adult a yes/no question about the walking stick."
+  },
+  "ttft_ms": 5171,
+  "type": "result",
+  "duration_ms": 6888,
+  "ttft_stream_ms": 3844,
+  "time_to_request_ms": 24,
+  "first_content_frame_ms": 3845,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

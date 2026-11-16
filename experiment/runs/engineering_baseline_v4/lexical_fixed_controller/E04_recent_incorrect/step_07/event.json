@@ -1,0 +1,8 @@
+{
+  "sequence": 7,
+  "action": "finish",
+  "accepted": true,
+  "source": "system",
+  "event": "episode_completed",
+  "object_id": "o4"
+}

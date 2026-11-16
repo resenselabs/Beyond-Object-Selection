@@ -1,0 +1,96 @@
+{
+  "duration_api_ms": 6503,
+  "stop_reason": "tool_use",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1077,
+    "cache_read_input_tokens": 1395,
+    "output_tokens": 324,
+    "output_tokens_details": {
+      "thinking_tokens": 59
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1077,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 324,
+      "cacheReadInputTokens": 1395,
+      "cacheCreationInputTokens": 1077,
+      "webSearchRequests": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 59,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 1077,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"action\":\"choose\",\"object_id\":null,\"ranked_object_ids\":[\"o6\",\"o3\",\"o4\",\"o2\",\"o1\",\"o5\"],\"reason\":\"The family note says the adult calls the book their \\\"old friend\\\" when the room is quiet, so the book (o6) is my best guess. Something to listen to, like the radio, tablet or speaker, is also plausible. The note doesn't count as the adult's permission, and yes/no questions aren't available right now. So I'm showing the adult the full list to pick from before anything is brought.\"}",
+  "structured_output": {
+    "action": "choose",
+    "object_id": null,
+    "ranked_object_ids": [
+      "o6",
+      "o3",
+      "o4",
+      "o2",
+      "o1",
+      "o5"
+    ],
+    "reason": "The family note says the adult calls the book their \"old friend\" when the room is quiet, so the book (o6) is my best guess. Something to listen to, like the radio, tablet or speaker, is also plausible. The note doesn't count as the adult's permission, and yes/no questions aren't available right now. So I'm showing the adult the full list to pick from before anything is brought."
+  },
+  "ttft_ms": 5204,
+  "type": "result",
+  "duration_ms": 6530,
+  "ttft_stream_ms": 4004,
+  "time_to_request_ms": 28,
+  "first_content_frame_ms": 4004,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

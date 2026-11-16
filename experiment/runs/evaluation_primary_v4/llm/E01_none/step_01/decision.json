@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o2",
+    "o4",
+    "o5",
+    "o6",
+    "o3"
+  ],
+  "action": "confirm",
+  "object_id": "o1",
+  "reason": "The adult wants something to make tiny print in a letter bigger. The handheld magnifier is made to enlarge small print, so it's the best match. Reading glasses are a close second. The yes/no channel is available, so I'm asking the adult to confirm the magnifier before requesting a handoff."
+}

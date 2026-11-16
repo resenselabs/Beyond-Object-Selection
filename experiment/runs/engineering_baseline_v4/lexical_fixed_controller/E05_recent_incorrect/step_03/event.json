@@ -1,0 +1,9 @@
+{
+  "sequence": 3,
+  "action": "confirm",
+  "accepted": true,
+  "source": "adult",
+  "event": "binary_response",
+  "object_id": "o5",
+  "response": "yes"
+}

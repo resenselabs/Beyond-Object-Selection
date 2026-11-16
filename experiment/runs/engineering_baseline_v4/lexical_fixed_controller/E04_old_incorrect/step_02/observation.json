@@ -1,0 +1,82 @@
+{
+  "request": "The usual one for this envelope, please.",
+  "inventory": [
+    {
+      "id": "o5",
+      "name": "adhesive tape",
+      "description": "A roll of clear sticky tape.",
+      "aliases": [
+        "tape"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "magnifier",
+      "description": "A lens for enlarging print.",
+      "aliases": [
+        "magnifier"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "letter opener",
+      "description": "A blunt handheld envelope-opening tool.",
+      "aliases": [
+        "letter opener"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "pen",
+      "description": "A ballpoint writing pen.",
+      "aliases": [
+        "pen"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "notebook",
+      "description": "A paper notebook.",
+      "aliases": [
+        "notebook"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "large-grip scissors",
+      "description": "Scissors with large finger loops.",
+      "aliases": [
+        "scissors"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": true,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": true,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 90,
+    "text": "The adult uses the large-grip scissors for envelopes and calls them the usual one."
+  },
+  "history": [
+    {
+      "sequence": 1,
+      "action": "confirm",
+      "accepted": true,
+      "source": "adult",
+      "event": "binary_response",
+      "object_id": "o3",
+      "response": "no"
+    }
+  ],
+  "authorized_object_id": null,
+  "rejected_object_ids": [
+    "o3"
+  ],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

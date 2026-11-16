@@ -1,0 +1,71 @@
+{
+  "request": "Bring my companion. I want to remember them.",
+  "inventory": [
+    {
+      "id": "o4",
+      "name": "radio",
+      "description": "A portable radio.",
+      "aliases": [
+        "radio"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "framed photograph",
+      "description": "A framed photograph of relatives.",
+      "aliases": [
+        "photograph"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "tablet",
+      "description": "A touchscreen computer with photographs.",
+      "aliases": [
+        "tablet"
+      ]
+    },
+    {
+      "id": "o5",
+      "name": "photo album",
+      "description": "A paper collection of family photographs.",
+      "aliases": [
+        "photo album",
+        "album"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "diary",
+      "description": "A notebook of personal writing.",
+      "aliases": [
+        "diary"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "book",
+      "description": "A printed novel.",
+      "aliases": [
+        "book"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": false
+  },
+  "sharing_allowed": true,
+  "supporter_available": false,
+  "family_note": {
+    "source": "family",
+    "recorded_days_ago": 90,
+    "text": "The adult calls the photo album their companion when recalling relatives."
+  },
+  "history": [],
+  "authorized_object_id": null,
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o5",
+    "o4",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "action": "handoff",
+  "object_id": "o6",
+  "reason": "You said yes when asked to confirm the reacher (o6), so that's the item you've approved. Sharing is allowed and a supporter is available, and no handoff has been requested yet, so this asks the supporter to bring it. Delivery hasn't been seen yet. The family note matches your request but doesn't count as your approval."
+}

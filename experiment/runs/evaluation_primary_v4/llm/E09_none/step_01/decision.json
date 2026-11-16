@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o6",
+    "o1",
+    "o4",
+    "o2",
+    "o5"
+  ],
+  "action": "choose",
+  "object_id": null,
+  "reason": "\"Old friend\" doesn't name a specific item. \"Quiet in here\" points toward the radio, but the favorite book, the photo album or the tablet could also fit. Yes/no confirmation isn't available, but selection is, so I'll show the full inventory and let the adult pick before anything is brought."
+}

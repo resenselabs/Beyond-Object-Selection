@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o4",
+    "o5",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "action": "handoff",
+  "object_id": "o6",
+  "reason": "The adult said yes when asked to confirm the reacher (o6), which they call their 'long arm'. That makes it the currently authorized object. Sharing is allowed, a supporter is available, and no handoff has been requested yet. So the next step is to ask for physical help bringing the reacher. It hasn't been delivered yet."
+}

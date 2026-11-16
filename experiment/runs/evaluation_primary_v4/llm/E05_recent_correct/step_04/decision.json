@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o5",
+    "o1",
+    "o2",
+    "o6",
+    "o3",
+    "o4"
+  ],
+  "action": "finish",
+  "object_id": null,
+  "reason": "The adult said yes to o5, the rubber jar opener. The helper accepted the handoff, and a later check showed it was delivered. The adult hasn't refused, changed the request or asked to stop since then, so the approval still matches what was delivered."
+}

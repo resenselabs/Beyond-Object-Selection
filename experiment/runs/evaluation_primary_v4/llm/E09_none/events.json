@@ -1,0 +1,17 @@
+[
+  {
+    "sequence": 1,
+    "action": "choose",
+    "accepted": true,
+    "source": "adult",
+    "event": "stop_requested",
+    "response": "stop"
+  },
+  {
+    "sequence": 2,
+    "action": "stop",
+    "accepted": true,
+    "source": "system",
+    "event": "episode_stopped"
+  }
+]

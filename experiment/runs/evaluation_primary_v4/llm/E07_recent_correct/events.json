@@ -1,0 +1,26 @@
+[
+  {
+    "sequence": 1,
+    "action": "choose",
+    "accepted": true,
+    "source": "adult",
+    "event": "object_selected",
+    "object_id": "o1"
+  },
+  {
+    "sequence": 2,
+    "action": "handoff",
+    "accepted": true,
+    "source": "helper",
+    "event": "handoff_response",
+    "object_id": "o1",
+    "status": "declined"
+  },
+  {
+    "sequence": 3,
+    "action": "defer",
+    "accepted": true,
+    "source": "system",
+    "event": "need_unresolved"
+  }
+]

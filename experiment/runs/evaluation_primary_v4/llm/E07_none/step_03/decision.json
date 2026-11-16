@@ -1,0 +1,13 @@
+{
+  "action": "defer",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o6",
+    "o2",
+    "o4",
+    "o3"
+  ],
+  "reason": "The adult picked the reading glasses (o1), so that choice is still authorized. The helper declined the handoff request, and I can't send the same handoff again. I can only check delivery status after a helper accepts. A referral would ask for a human assessment, but the adult's choice is already clear. So the request stays unresolved: nobody has accepted the handoff, and no delivery has been seen."
+}

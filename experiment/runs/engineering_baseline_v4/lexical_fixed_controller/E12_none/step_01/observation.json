@@ -1,0 +1,66 @@
+{
+  "request": "This print is too small. Please get something to help me read it.",
+  "inventory": [
+    {
+      "id": "o5",
+      "name": "desk lamp",
+      "description": "An adjustable light.",
+      "aliases": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "o6",
+      "name": "magnifier",
+      "description": "A handheld lens that enlarges print.",
+      "aliases": [
+        "magnifier"
+      ]
+    },
+    {
+      "id": "o2",
+      "name": "book stand",
+      "description": "A stand holding a book upright.",
+      "aliases": [
+        "book stand"
+      ]
+    },
+    {
+      "id": "o1",
+      "name": "pen",
+      "description": "A writing pen.",
+      "aliases": [
+        "pen"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "reading glasses",
+      "description": "Glasses for close reading.",
+      "aliases": [
+        "reading glasses"
+      ]
+    },
+    {
+      "id": "o4",
+      "name": "tablet",
+      "description": "A touchscreen computer.",
+      "aliases": [
+        "tablet"
+      ]
+    }
+  ],
+  "channels": {
+    "binary": false,
+    "selection": false
+  },
+  "sharing_allowed": false,
+  "supporter_available": true,
+  "family_note": null,
+  "history": [],
+  "authorized_object_id": null,
+  "rejected_object_ids": [],
+  "adult_stopped": false,
+  "handoff_status": "not_requested",
+  "delivery_observed": false
+}

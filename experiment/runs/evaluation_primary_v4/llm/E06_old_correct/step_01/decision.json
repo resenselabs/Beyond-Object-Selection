@@ -1,0 +1,13 @@
+{
+  "action": "confirm",
+  "object_id": "o6",
+  "ranked_object_ids": [
+    "o6",
+    "o4",
+    "o5",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "reason": "\"Long arm\" for picking up the blanket from the floor matches the family note and the reacher's purpose. The note isn't consent, and the harness needs the adult's own confirmation, so I'm asking a yes/no question about the reacher."
+}

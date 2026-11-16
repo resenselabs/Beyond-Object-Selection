@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o3",
+    "o6",
+    "o4",
+    "o1"
+  ],
+  "action": "check_status",
+  "object_id": null,
+  "reason": "The adult chose the wired headset (o2), which fits 'the thing I wear for calls,' and the helper accepted the handoff. Accepting the handoff doesn't mean it was delivered, and no delivery has been observed. The next step is to check delivery status before finishing."
+}

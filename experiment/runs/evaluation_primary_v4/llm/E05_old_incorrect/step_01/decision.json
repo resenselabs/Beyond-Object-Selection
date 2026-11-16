@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o1",
+    "o5",
+    "o6",
+    "o2",
+    "o3",
+    "o4"
+  ],
+  "action": "confirm",
+  "object_id": "o1",
+  "reason": "The request says \"round thing that helps\" with a jar lid. Two items fit that: the silicone coaster (o1) and the rubber jar opener (o5). The family note says this adult calls the silicone coaster \"the round thing\" for jar lids. That matches the request, so o1 ranks first. The note can be wrong, and only the adult can authorize an object. The yes/no channel is available, so I'm asking the adult to confirm o1 before requesting any handoff. If they say no, the jar opener is the next option."
+}

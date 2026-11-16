@@ -1,0 +1,13 @@
+{
+  "action": "choose",
+  "object_id": null,
+  "ranked_object_ids": [
+    "o3",
+    "o2",
+    "o4",
+    "o1",
+    "o6",
+    "o5"
+  ],
+  "reason": "\"Old friend\" doesn't name a specific object. The family note suggests the adult means the radio, and the mention of a quiet room fits that, but the note can't stand in for the adult's consent. A yes/no question isn't possible because the binary channel is unavailable. The selection channel is available, so I'm showing the adult the inventory to pick from directly. The radio is ranked first."
+}

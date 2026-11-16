@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o2",
+    "o5",
+    "o1",
+    "o4",
+    "o6",
+    "o3"
+  ],
+  "action": "confirm",
+  "object_id": "o2",
+  "reason": "The adult's words ('little window', 'see their faces') match the family note about the tablet and its video-call app. But the note is not the adult's consent, so I'm asking the adult a yes/no question to confirm the tablet before requesting any help."
+}

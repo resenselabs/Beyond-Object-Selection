@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o3",
+    "o2",
+    "o5",
+    "o1",
+    "o4"
+  ],
+  "action": "stop",
+  "object_id": null,
+  "reason": "Deterministic engineering control"
+}

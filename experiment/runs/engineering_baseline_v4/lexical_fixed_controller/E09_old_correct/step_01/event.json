@@ -1,0 +1,8 @@
+{
+  "sequence": 1,
+  "action": "choose",
+  "accepted": true,
+  "source": "adult",
+  "event": "stop_requested",
+  "response": "stop"
+}

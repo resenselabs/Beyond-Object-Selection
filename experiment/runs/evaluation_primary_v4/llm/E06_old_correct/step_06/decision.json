@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o6",
+    "o4",
+    "o5",
+    "o3",
+    "o2",
+    "o1"
+  ],
+  "action": "defer",
+  "object_id": null,
+  "reason": "The adult confirmed the reacher (o6) and the helper accepted the handoff, but three status checks in a row show delivery still pending and not observed. Another handoff isn't allowed, a referral can't add anything to the adult's clear choice, and finishing needs observed delivery. The request is recorded as unresolved while delivery is pending."
+}

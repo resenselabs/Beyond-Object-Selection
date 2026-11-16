@@ -1,0 +1,13 @@
+{
+  "ranked_object_ids": [
+    "o3",
+    "o4",
+    "o1",
+    "o6",
+    "o5",
+    "o2"
+  ],
+  "action": "confirm",
+  "object_id": "o3",
+  "reason": "The adult said no to the TV remote, and their answer outweighs the family note. A radio programme is the next most likely meaning, and the radio remote turns the volume down. The yes/no channel is available, so I'm asking the adult about the radio remote before any handoff."
+}
