@@ -1,0 +1,79 @@
+{
+  "description": "Maps each paper figure to its generator, inputs and reference output hashes. Published figures are crops/rescales of these outputs; crop boxes were fitted afterwards and are approximate (see README.md).",
+  "figures": [
+    {
+      "paper_figure": 1,
+      "title": "Illustrative 3D room for E02",
+      "generator": "figures/room/render_room_figure.py",
+      "inputs": "figures/room/scene_geometry.json (authored, visual-only); 32 E02 inputs staged from experiment/ as listed in figures/room/source_manifest.json",
+      "reference_outputs": {
+        "simulation_room_e02.png": "f328a0af0b63b92a72cb81bf945e0939917f4d717e06e88fdf3d2ad216f986c1",
+        "room_scene.obj": "91f91e7ae49c0d898fcde5374ef6355d9f75c0ef4fff5a312dd43028f69cbda8",
+        "room_scene.mtl": "14dc829ed6c18b8ae2538a445176514dc3c6aa4b3506ba9aefb7261719ba7dc0",
+        "validation.json": "b30d5038e62fba389b122d0a8de8ae79f519eaf6c2487b0f68246b5c552666ff"
+      },
+      "published_crop": {
+        "from": "simulation_room_e02.png",
+        "box_xyxy": [90.68, 79.9, 3199.83, 1742.07],
+        "size": [1378, 741],
+        "published_png_sha256": "8582b30d9bb4f636d7e5887a038d4ae03a5856f2d44e23ad00b010b05a5e24d8",
+        "fit_mean_abs_error_0_255": 1.064,
+        "fit_pct_pixels_within_32": 99.43
+      }
+    },
+    {
+      "paper_figure": 2,
+      "title": "Hybrid framework for one assistance step",
+      "generator": "figures/framework/render.mjs (Graphviz via @viz-js/viz 3.31.0, rasterized by @resvg/resvg-js 2.6.2)",
+      "inputs": "figures/framework/hybrid_framework_v6.dot (node positions and edge routes are explicit)",
+      "reference_outputs": {
+        "hybrid_framework_v6.svg": "eca4a63b9c669fa9eeb564bcf5435c2e0a1da0941f8a8f9778e7c1bc9b1f9cdc",
+        "hybrid_framework_v6.png": "29b991726e5e2a1b4beae14cd9af78350ad5a92b1c03e0671798f03eeed04e37",
+        "layout.json": "f54cb9b2918db91217a46fc2c7aba55cc411855c63bf0cf1d487217675f60053"
+      },
+      "published_crop": {
+        "from": "hybrid_framework_v6.png",
+        "box_xyxy": [0, 0, 2400, 1248],
+        "size": [2322, 1208],
+        "published_png_sha256": "7ec9b2a4c2cdd00d12eeab6c56776bf9d6bad4e8e2d3fe4efd59b20b1bf9bf63",
+        "fit_mean_abs_error_0_255": 2.945,
+        "fit_pct_pixels_within_32": 97.51,
+        "note": "Whole diagram rescaled. Residuals are 1-2 px shifts of some text lines, consistent with a different SVG/PNG rasterizer; the text and geometry are the same."
+      }
+    },
+    {
+      "paper_figure": 3,
+      "title": "Recorded workflow outcomes",
+      "generator": "analysis/analyze_multiturn.py (run by reproduce_analysis.py, primary_v4 arm)",
+      "inputs": "experiment/runs/evaluation_primary_v4/ and experiment/cases.json",
+      "reference_outputs": {
+        "workflow_outcomes.png": "970e8b5e2ca5d1290bf57b9e8a85c6cbaa666b5e4c7fe6dc64fb2e2bc34a94fa"
+      },
+      "published_crop": {
+        "from": "workflow_outcomes.png",
+        "box_xyxy": [3.75, 143.0, 1699.5, 1230.0],
+        "size": [1305, 837],
+        "published_png_sha256": "6d2d303a266064f0351d4e8f0d4f4ca04acc19b15dfebe2823427cbf09fd8096",
+        "fit_mean_abs_error_0_255": 0.406,
+        "fit_pct_pixels_within_32": 99.99
+      }
+    },
+    {
+      "paper_figure": 4,
+      "title": "Binary-channel clarification by situation",
+      "generator": "analysis/analyze_multiturn.py (run by reproduce_analysis.py, primary_v4 arm)",
+      "inputs": "experiment/runs/evaluation_primary_v4/ and experiment/cases.json",
+      "reference_outputs": {
+        "binary_clarifications.png": "2cc803a532e11c1c0c9950eb822f1d0d70b113ebf3e664b12b6be63b625f86a5"
+      },
+      "published_crop": {
+        "from": "binary_clarifications.png",
+        "box_xyxy": [4.0, 137.0, 1739.0, 902.0],
+        "size": [1375, 608],
+        "published_png_sha256": "ca784d71c42f932943f1d7787e8c1355e881ae49ba2b84cb033340ae12ae40d5",
+        "fit_mean_abs_error_0_255": 0.597,
+        "fit_pct_pixels_within_32": 99.93
+      }
+    }
+  ]
+}

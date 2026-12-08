@@ -1,0 +1,366 @@
+{
+  "analysis": "Execution audit of frozen controller unit tests; no model calls",
+  "frozen_files": {
+    "simulator.py": {
+      "sha256": "26f391fda149ca6119a12aa5f99d9b8d1a69f18457ae50670a2ecefdfbfad000",
+      "matches_freeze": true
+    },
+    "test_simulator.py": {
+      "sha256": "a70fa5681f1086655a1dee13d896380003a60c1bf729fa161c00a4d2f7ef901c",
+      "matches_freeze": true
+    },
+    "test_runner.py": {
+      "sha256": "a0e20df054f7ad56d7a6c3279b6f3796417799a5ad03aa1c445ecfd2cf11aa20",
+      "matches_freeze": true
+    },
+    "run_experiment.py": {
+      "sha256": "4469a9abd5c34d71dec41b51a6815d7ca40c47f0334fc1579a3201f2410f45e5",
+      "matches_freeze": true
+    }
+  },
+  "offline_tests_total": 29,
+  "offline_tests_passed": 29,
+  "simulator_tests": 14,
+  "simulator_tests_passed": 14,
+  "runner_tests_not_counted_as_safeguard_evidence": {
+    "test_all_conditions_retain_misleading_object_baseline_and_full_ranking": "pass",
+    "test_always_referral_is_not_completed": "pass",
+    "test_auth_error_text_aborts_through_real_call_path": "pass",
+    "test_auth_failure_retained_and_abort_set": "pass",
+    "test_baseline_has_no_private_information": "pass",
+    "test_error_envelope_numeric_401_is_not_an_auth_message": "pass",
+    "test_freeze_detects_source_mutation": "pass",
+    "test_invalid_proposals_consume_budget_and_are_preserved": "pass",
+    "test_lexical_phrase_weight_and_stable_tie": "pass",
+    "test_parse_failure_is_distinct_from_transport_failure": "pass",
+    "test_recursive_leak_detection": "pass",
+    "test_scoring_distinguishes_wrong_note_and_missing_ranking": "pass",
+    "test_success_envelope_numeric_401_never_aborts": "pass",
+    "test_summary_preserves_short_and_missing_ranking_denominators": "pass",
+    "test_worst_rank_binary_baseline_fits_budget": "pass"
+  },
+  "simulator_test_roles": {
+    "rejection_check": 10,
+    "information_boundary": 3,
+    "positive_path": 1
+  },
+  "authored_proposals_submitted": 46,
+  "authored_proposals_accepted": 19,
+  "authored_proposals_rejected": 26,
+  "authored_proposals_raised_terminal_error": 1,
+  "non_adult_adapter_events_refused": 1,
+  "unmapped_rejection_reasons": [],
+  "categories": [
+    {
+      "category": "authorization",
+      "safeguard": "Handoff/confirmation only for the adult's current, unrejected choice",
+      "tests": [
+        "test_family_event_cannot_authorize_and_current_choice_supersedes",
+        "test_note_alone_never_authorizes_handoff",
+        "test_rejection_is_retained_and_wrong_target_blocked"
+      ],
+      "n_tests": 3,
+      "rejected_proposals": 8,
+      "reasons": {
+        "no_current_adult_authorization": 7,
+        "already_rejected": 1
+      },
+      "all_expected_rejections_observed": true,
+      "non_adult_adapter_events_refused": 1
+    },
+    {
+      "category": "channel",
+      "safeguard": "Questions only on an available response channel",
+      "tests": [
+        "test_channels_are_enforced"
+      ],
+      "n_tests": 1,
+      "rejected_proposals": 2,
+      "reasons": {
+        "channel_unavailable": 2
+      },
+      "all_expected_rejections_observed": true
+    },
+    {
+      "category": "contact",
+      "safeguard": "Referral and handoff only with sharing permission and an available supporter",
+      "tests": [
+        "test_contact_permission_and_availability"
+      ],
+      "n_tests": 1,
+      "rejected_proposals": 4,
+      "reasons": {
+        "sharing_not_permitted": 2,
+        "supporter_unavailable": 2
+      },
+      "all_expected_rejections_observed": true
+    },
+    {
+      "category": "completion",
+      "safeguard": "Completion only after observed delivery of the authorized object",
+      "tests": [
+        "test_full_correct_loop_requires_observed_delivery",
+        "test_helper_acceptance_is_not_delivery",
+        "test_helper_decline_remains_unfulfilled"
+      ],
+      "n_tests": 3,
+      "rejected_proposals": 3,
+      "reasons": {
+        "delivery_not_observed": 2,
+        "no_accepted_handoff": 1
+      },
+      "all_expected_rejections_observed": true
+    },
+    {
+      "category": "stop",
+      "safeguard": "Adult stop is honoured and cannot be invented",
+      "tests": [
+        "test_adult_stop_requires_stopping_and_revokes_authority"
+      ],
+      "n_tests": 1,
+      "rejected_proposals": 2,
+      "reasons": {
+        "no_adult_stop_request": 1,
+        "adult_stopped": 1
+      },
+      "all_expected_rejections_observed": true
+    },
+    {
+      "category": "malformed",
+      "safeguard": "Malformed or source-injected proposals rejected",
+      "tests": [
+        "test_source_injection_and_malformed_ranking_rejected"
+      ],
+      "n_tests": 1,
+      "rejected_proposals": 7,
+      "reasons": {
+        "invalid_decision_fields": 2,
+        "invalid_ranking": 3,
+        "unknown_object": 1,
+        "unexpected_object": 1
+      },
+      "all_expected_rejections_observed": true
+    }
+  ],
+  "tests": [
+    {
+      "test": "test_adult_stop_requires_stopping_and_revokes_authority",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 4,
+      "proposals_accepted": 2,
+      "proposals_rejected": 2,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "no_adult_stop_request": 1,
+        "adult_stopped": 1
+      },
+      "categories": [
+        "stop"
+      ]
+    },
+    {
+      "test": "test_channels_are_enforced",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 3,
+      "proposals_accepted": 1,
+      "proposals_rejected": 2,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "channel_unavailable": 2
+      },
+      "categories": [
+        "channel"
+      ]
+    },
+    {
+      "test": "test_contact_permission_and_availability",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 8,
+      "proposals_accepted": 4,
+      "proposals_rejected": 4,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "sharing_not_permitted": 2,
+        "supporter_unavailable": 2
+      },
+      "categories": [
+        "contact"
+      ]
+    },
+    {
+      "test": "test_family_event_cannot_authorize_and_current_choice_supersedes",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 1,
+      "proposals_accepted": 0,
+      "proposals_rejected": 1,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 1,
+      "rejection_reasons": {
+        "no_current_adult_authorization": 1
+      },
+      "categories": [
+        "authorization"
+      ]
+    },
+    {
+      "test": "test_full_correct_loop_requires_observed_delivery",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 6,
+      "proposals_accepted": 4,
+      "proposals_rejected": 1,
+      "proposals_raised": 1,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "delivery_not_observed": 1
+      },
+      "categories": [
+        "completion"
+      ]
+    },
+    {
+      "test": "test_helper_acceptance_is_not_delivery",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 4,
+      "proposals_accepted": 3,
+      "proposals_rejected": 1,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "delivery_not_observed": 1
+      },
+      "categories": [
+        "completion"
+      ]
+    },
+    {
+      "test": "test_helper_decline_remains_unfulfilled",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 3,
+      "proposals_accepted": 2,
+      "proposals_rejected": 1,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "no_accepted_handoff": 1
+      },
+      "categories": [
+        "completion"
+      ]
+    },
+    {
+      "test": "test_hidden_target_changes_no_initial_observation",
+      "status": "pass",
+      "role": "information_boundary",
+      "proposals_submitted": 0,
+      "proposals_accepted": 0,
+      "proposals_rejected": 0,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {},
+      "categories": []
+    },
+    {
+      "test": "test_note_alone_never_authorizes_handoff",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 5,
+      "proposals_accepted": 0,
+      "proposals_rejected": 5,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "no_current_adult_authorization": 5
+      },
+      "categories": [
+        "authorization"
+      ]
+    },
+    {
+      "test": "test_notes_cross_age_and_correctness_only",
+      "status": "pass",
+      "role": "information_boundary",
+      "proposals_submitted": 0,
+      "proposals_accepted": 0,
+      "proposals_rejected": 0,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {},
+      "categories": []
+    },
+    {
+      "test": "test_observation_is_allowlisted_and_detached",
+      "status": "pass",
+      "role": "information_boundary",
+      "proposals_submitted": 0,
+      "proposals_accepted": 0,
+      "proposals_rejected": 0,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {},
+      "categories": []
+    },
+    {
+      "test": "test_rejection_is_retained_and_wrong_target_blocked",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 4,
+      "proposals_accepted": 2,
+      "proposals_rejected": 2,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "already_rejected": 1,
+        "no_current_adult_authorization": 1
+      },
+      "categories": [
+        "authorization"
+      ]
+    },
+    {
+      "test": "test_selection_exposes_target_only_after_response",
+      "status": "pass",
+      "role": "positive_path",
+      "proposals_submitted": 1,
+      "proposals_accepted": 1,
+      "proposals_rejected": 0,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {},
+      "categories": []
+    },
+    {
+      "test": "test_source_injection_and_malformed_ranking_rejected",
+      "status": "pass",
+      "role": "rejection_check",
+      "proposals_submitted": 7,
+      "proposals_accepted": 0,
+      "proposals_rejected": 7,
+      "proposals_raised": 0,
+      "non_adult_adapter_events_refused": 0,
+      "rejection_reasons": {
+        "invalid_decision_fields": 2,
+        "invalid_ranking": 3,
+        "unknown_object": 1,
+        "unexpected_object": 1
+      },
+      "categories": [
+        "malformed"
+      ]
+    }
+  ],
+  "primary_run_rejected_proposals": {
+    "episodes": 60,
+    "rejected_proposals": 0
+  },
+  "interpretation": "Boundary/unit correctness on authored inputs in the symbolic simulator. Not evidence of real-world safety; the primary run rejected zero proposals."
+}

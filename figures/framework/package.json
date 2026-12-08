@@ -1,0 +1,11 @@
+{
+  "name": "humane-hybrid-framework-diagram",
+  "version": "6.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": {
+    "@viz-js/viz": "3.31.0",
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

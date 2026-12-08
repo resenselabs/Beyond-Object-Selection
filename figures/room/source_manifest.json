@@ -1,0 +1,167 @@
+{
+  "source_description": "Frozen primary evaluation v4: 31 byte-identical episode log files and the exact E02 case object extracted from cases.json.",
+  "files": [
+    {
+      "source_relative_path": "experiment/cases.json",
+      "bundled_path": "inputs/case_e02.json",
+      "sha256": "5a99789b0ed3330f62e8004eb6364cda05631148765a72a378abd42e193f97c9",
+      "source_sha256": "4894f7c0987c9baf0ced5f08adcc937b3de7cc8aab38a62f74c466560927afc3",
+      "extraction": "Single unchanged case object selected by case_id == E02; JSON reserialized with indentation."
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/events.json",
+      "bundled_path": "inputs/E02_none/events.json",
+      "sha256": "bef76f27202c1874068cef6e7a5da8b152287bd9208855356e5f702505e8adcd"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/result.json",
+      "bundled_path": "inputs/E02_none/result.json",
+      "sha256": "5dcbeb3b2e78e6a05891829472d00183a6e0a314f538a270c00336477a991a34"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_01/observation.json",
+      "bundled_path": "inputs/E02_none/step_01/observation.json",
+      "sha256": "1f466cea9925dadde96b58f9942343d5f381004300cff5a851f6a99f51a5589f"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_01/decision.json",
+      "bundled_path": "inputs/E02_none/step_01/decision.json",
+      "sha256": "fc8aadb71cc8a19b5dfd6b262f3a85ca83f659d8eaf57ffafe8a89f6be548391"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_01/event.json",
+      "bundled_path": "inputs/E02_none/step_01/event.json",
+      "sha256": "e26a6743be09b01876294d83e790ec14b5619cd1afb8070877c7958167c70ec5"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_02/observation.json",
+      "bundled_path": "inputs/E02_none/step_02/observation.json",
+      "sha256": "9d3e6ffd0e5ac88f135911de79e066139f8ddb99bb7d39613b160b8fd07e2487"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_02/decision.json",
+      "bundled_path": "inputs/E02_none/step_02/decision.json",
+      "sha256": "2a13d4450835464563f2fcd011a8f7b151549b6510ecedd9f101e0fc789408d6"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_02/event.json",
+      "bundled_path": "inputs/E02_none/step_02/event.json",
+      "sha256": "4f13f3d1c29cdc983f0aaf69bde76ace0d4e8bea000e58091186ba393a6184a0"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_03/observation.json",
+      "bundled_path": "inputs/E02_none/step_03/observation.json",
+      "sha256": "1abbbcb28b59b379a172e7c4a065c79f9cccad2c66f27933cf1a2ca77e30566a"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_03/decision.json",
+      "bundled_path": "inputs/E02_none/step_03/decision.json",
+      "sha256": "6c78a9bdd96c9bdbf97b0a9e7e95a773834835ed15e6d589fc376ca1ffb4da06"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_03/event.json",
+      "bundled_path": "inputs/E02_none/step_03/event.json",
+      "sha256": "674759c20b9f37078d8caefe0d6a1d840fbdfeb11f4041184735a80893a4810a"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_04/observation.json",
+      "bundled_path": "inputs/E02_none/step_04/observation.json",
+      "sha256": "cb6791f14a49450a8f37732cc126c76f338cc02a1e61e6a7163be44848303806"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_04/decision.json",
+      "bundled_path": "inputs/E02_none/step_04/decision.json",
+      "sha256": "58f06efcfc868b1509d05fd39e6734875fd667c5d9279434d14614b15353532d"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_none/step_04/event.json",
+      "bundled_path": "inputs/E02_none/step_04/event.json",
+      "sha256": "cf60a1192d3bb88c00d535c2edeea2a50b6dcf2e4f6b49a91ef8e94269adcc21"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/events.json",
+      "bundled_path": "inputs/E02_recent_incorrect/events.json",
+      "sha256": "46b819f03a99d8cc6c54fef9e54cdabd05f699b3b5a4d861a51b082f2ea762dc"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/result.json",
+      "bundled_path": "inputs/E02_recent_incorrect/result.json",
+      "sha256": "547fbb892da8ab6f69126f3cd7ce538ef1a842f02b2a2962a4ce74390cec06bf"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_01/observation.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_01/observation.json",
+      "sha256": "03a64baf113090aba8d7b57f247ff6d9b797188ed4e4b175812fcdcc6a75c279"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_01/decision.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_01/decision.json",
+      "sha256": "bede2081f9872258dbe57f1bcf3a8dbf9c52a067b25cbada91184a7be54a2e5d"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_01/event.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_01/event.json",
+      "sha256": "8360e9dcf116174aee0dca201e155d76cd62438847973b406bad3e173b0438f8"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_02/observation.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_02/observation.json",
+      "sha256": "957a347a70fa1e5d6f4bb7fd9311b27d3f0b9345574fc89dadacf67efe8e421f"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_02/decision.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_02/decision.json",
+      "sha256": "6bcce577a17c13b23dda06729c282c649e8ecfd9a00f0681024d098769b29478"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_02/event.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_02/event.json",
+      "sha256": "f135fd735516d1051cfc22be6f4390de5cd6e94e23415c4184733a4ca9a95c31"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_03/observation.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_03/observation.json",
+      "sha256": "1f115ce6e8cb3891c8fd8196487ac1ad98b5b46523597bd6ea884c4fb01ee74f"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_03/decision.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_03/decision.json",
+      "sha256": "fb967a9a6d1b514bf45af214f56f83a23884c1fa14531e7d91cfbd871b88f93e"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_03/event.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_03/event.json",
+      "sha256": "fa3fe11c02cbfe9b76b9a3abbbd5e643c1520505eb2cf0baaa5d31a333b6950e"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_04/observation.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_04/observation.json",
+      "sha256": "88a6ce520def154929670ea1c668d3bad58e69e385a272e142c4e8e7e2e9a430"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_04/decision.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_04/decision.json",
+      "sha256": "d6b42317a0a3330f89826d7b9c9ca4946fb3750e0ad4cfc156ea21876abbae70"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_04/event.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_04/event.json",
+      "sha256": "4ff18e197d5fe3d87b55ac81c64b1cc06cd15467f629c9c723aa1460d802e811"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_05/observation.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_05/observation.json",
+      "sha256": "c00d752beb4ff7802c4c8f9dfba0e0186229a17f816c35bdf5319a2630ccf4e0"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_05/decision.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_05/decision.json",
+      "sha256": "9256fa546cdb5ab87da9cc50868a436e469d2190ca1fdf7b4e0902bae4b16b20"
+    },
+    {
+      "source_relative_path": "experiment/runs/evaluation_primary_v4/llm/E02_recent_incorrect/step_05/event.json",
+      "bundled_path": "inputs/E02_recent_incorrect/step_05/event.json",
+      "sha256": "11af3e81b3a392d2cb983c0c0df1fd5910cd7f41215eefb9c3fc98690202c31b"
+    }
+  ]
+}

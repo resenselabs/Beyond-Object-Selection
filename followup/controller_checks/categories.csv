@@ -1,0 +1,7 @@
+category,safeguard,n_tests,rejected_proposals,reasons,tests
+authorization,"Handoff/confirmation only for the adult's current, unrejected choice",3,8,"{""already_rejected"": 1, ""no_current_adult_authorization"": 7}",test_family_event_cannot_authorize_and_current_choice_supersedes;test_note_alone_never_authorizes_handoff;test_rejection_is_retained_and_wrong_target_blocked
+channel,Questions only on an available response channel,1,2,"{""channel_unavailable"": 2}",test_channels_are_enforced
+contact,Referral and handoff only with sharing permission and an available supporter,1,4,"{""sharing_not_permitted"": 2, ""supporter_unavailable"": 2}",test_contact_permission_and_availability
+completion,Completion only after observed delivery of the authorized object,3,3,"{""delivery_not_observed"": 2, ""no_accepted_handoff"": 1}",test_full_correct_loop_requires_observed_delivery;test_helper_acceptance_is_not_delivery;test_helper_decline_remains_unfulfilled
+stop,Adult stop is honoured and cannot be invented,1,2,"{""adult_stopped"": 1, ""no_adult_stop_request"": 1}",test_adult_stop_requires_stopping_and_revokes_authority
+malformed,Malformed or source-injected proposals rejected,1,7,"{""invalid_decision_fields"": 2, ""invalid_ranking"": 3, ""unexpected_object"": 1, ""unknown_object"": 1}",test_source_injection_and_malformed_ranking_rejected
