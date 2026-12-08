@@ -43,3 +43,7 @@ python3 -m venv .venv
 Reanalysis reads the saved records without calling a model or requiring credentials. It compares the numerical summaries and CSVs against the retained results. The output directory must not already exist. The historical runner is retained as a frozen scientific input; its client-path fallback is not a required installation location for offline reproduction. No client binary or authentication material is included.
 
 No code or data license is granted by this package.
+
+## Follow-up replay
+
+The post-hoc declined-handoff recovery study is in [`followup/declined_handoff/`](followup/declined_handoff/). It replays 200 archived decisions across the same 60 episodes without new model calls. The recovery rule changes only the five E07 terminal decisions, increasing workflow concordance from 55/60 to 60/60; completed assistance remains 30/60. The rule was designed after inspecting E07 and is an illustration, not an independent validation. Reproduction commands, paired results, 18 scripted probes, and 14 policy boundary tests are included in that directory. The original evaluation records and frozen scientific inputs remain unchanged.
